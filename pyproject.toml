@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==69.5.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-mm-challenge"
+version = "1.0.0"
+description = "Adversarial Market-Making Agent - Yubi Engineering Campus Challenge (Problem 3)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+# Runtime dependencies: NONE. The production path is pure standard library so
+# container initialisation cannot fail on third-party resolution.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==7.4.4"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["yubi_mm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

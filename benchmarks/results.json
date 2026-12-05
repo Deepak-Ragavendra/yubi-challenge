@@ -1,0 +1,6741 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "python": "3.12.3",
+    "generated_unix": 1796492330,
+    "elapsed_seconds": 31.8,
+    "duration_ms_per_episode": 60000,
+    "in_sample_seeds": [
+      7,
+      13,
+      21
+    ],
+    "out_of_sample_seeds": [
+      101,
+      202
+    ],
+    "variants": [
+      "MM-Full",
+      "MM-NoToxicity",
+      "MM-NoSkew",
+      "MM-Static"
+    ],
+    "scenarios": [
+      "calm",
+      "stress",
+      "toxic",
+      "mixed"
+    ],
+    "fee_ticks_per_fill": 1,
+    "tick_size": 0.01,
+    "mm_latency_ms": "2 + U(0,3)"
+  },
+  "leaderboard": [
+    {
+      "variant": "MM-Full",
+      "episodes": 20,
+      "mean_pnl_ccy": 146.547,
+      "mean_pnl_ticks": 14654.7,
+      "mean_sharpe": 9.6433,
+      "mean_adverse_cost": 0.9241,
+      "mean_drawdown_ticks": 333.6,
+      "mean_edge_at_fill": 5.994,
+      "mean_uptime": 0.6524,
+      "kill_switch_rate": 0.0,
+      "mean_p99_us": 44.09,
+      "invariant_pass_rate": 1.0,
+      "pulls": 0,
+      "rank": 1
+    },
+    {
+      "variant": "MM-NoSkew",
+      "episodes": 20,
+      "mean_pnl_ccy": 144.9375,
+      "mean_pnl_ticks": 14493.75,
+      "mean_sharpe": 9.0924,
+      "mean_adverse_cost": 0.7784,
+      "mean_drawdown_ticks": 375.95,
+      "mean_edge_at_fill": 5.4862,
+      "mean_uptime": 0.6369,
+      "kill_switch_rate": 0.0,
+      "mean_p99_us": 45.82,
+      "invariant_pass_rate": 1.0,
+      "pulls": 0,
+      "rank": 2
+    },
+    {
+      "variant": "MM-NoToxicity",
+      "episodes": 20,
+      "mean_pnl_ccy": 137.3015,
+      "mean_pnl_ticks": 13730.15,
+      "mean_sharpe": 9.4864,
+      "mean_adverse_cost": 0.8026,
+      "mean_drawdown_ticks": 324.2,
+      "mean_edge_at_fill": 4.9392,
+      "mean_uptime": 0.637,
+      "kill_switch_rate": 0.0,
+      "mean_p99_us": 45.03,
+      "invariant_pass_rate": 1.0,
+      "pulls": 0,
+      "rank": 3
+    },
+    {
+      "variant": "MM-Static",
+      "episodes": 20,
+      "mean_pnl_ccy": 106.8035,
+      "mean_pnl_ticks": 10680.35,
+      "mean_sharpe": 8.127,
+      "mean_adverse_cost": 0.2809,
+      "mean_drawdown_ticks": 326.15,
+      "mean_edge_at_fill": 3.3143,
+      "mean_uptime": 0.6199,
+      "kill_switch_rate": 0.0,
+      "mean_p99_us": 44.67,
+      "invariant_pass_rate": 1.0,
+      "pulls": 0,
+      "rank": 4
+    }
+  ],
+  "rows": [
+    {
+      "scenario": "calm",
+      "seed": 7,
+      "pnl_ticks": 8771,
+      "pnl_ccy": 87.71,
+      "realised_ccy": 87.65,
+      "unrealised_ccy": 0.06,
+      "end_position": 6,
+      "max_abs_position": 26,
+      "fills": 589,
+      "buy_qty": 1293,
+      "sell_qty": 1287,
+      "kill_switch": false,
+      "events": 14078,
+      "venue_fills": 1558,
+      "throughput_eps": 234.6,
+      "decisions": 2797,
+      "decisions_p50_us": 24.65,
+      "decisions_p95_us": 38.62,
+      "decisions_p99_us": 43.69,
+      "decisions_max_us": 110.26,
+      "quotes_placed": 1392,
+      "cancels": 981,
+      "pulls": 0,
+      "ttl_refreshes": 6,
+      "requotes": 937,
+      "clamp_adjusts": 13,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.7887,
+      "sharpe_ep": 8.9596,
+      "max_drawdown_ticks": 310,
+      "profit_factor": 3.7844,
+      "toxicity_mean": 0.0498,
+      "edge_at_fill_ticks": 4.4615,
+      "adverse_cost_ticks": 0.2531,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 15,
+          "actions": 16,
+          "end_position": 9,
+          "pnl_ticks": 156
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 506,
+          "actions": 315,
+          "end_position": -4,
+          "pnl_ticks": -15827
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 656,
+          "actions": 325,
+          "end_position": 17,
+          "pnl_ticks": -20966
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 13,
+      "pnl_ticks": 7501,
+      "pnl_ccy": 75.01,
+      "realised_ccy": 74.360716,
+      "unrealised_ccy": 0.649284,
+      "end_position": 21,
+      "max_abs_position": 36,
+      "fills": 483,
+      "buy_qty": 1032,
+      "sell_qty": 1011,
+      "kill_switch": false,
+      "events": 13351,
+      "venue_fills": 1315,
+      "throughput_eps": 222.5,
+      "decisions": 2771,
+      "decisions_p50_us": 24.3,
+      "decisions_p95_us": 38.43,
+      "decisions_p99_us": 45.85,
+      "decisions_max_us": 2363.06,
+      "quotes_placed": 1170,
+      "cancels": 830,
+      "pulls": 0,
+      "ttl_refreshes": 11,
+      "requotes": 784,
+      "clamp_adjusts": 7,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.827,
+      "sharpe_ep": 8.4482,
+      "max_drawdown_ticks": 139,
+      "profit_factor": 3.4978,
+      "toxicity_mean": 0.0764,
+      "edge_at_fill_ticks": 4.9123,
+      "adverse_cost_ticks": 0.2406,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 12,
+          "actions": 13,
+          "end_position": 0,
+          "pnl_ticks": 81
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 374,
+          "actions": 246,
+          "end_position": -75,
+          "pnl_ticks": -11765
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 521,
+          "actions": 243,
+          "end_position": 13,
+          "pnl_ticks": -16307
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 21,
+      "pnl_ticks": 7129,
+      "pnl_ccy": 71.29,
+      "realised_ccy": 71.14,
+      "unrealised_ccy": 0.15,
+      "end_position": 9,
+      "max_abs_position": 29,
+      "fills": 495,
+      "buy_qty": 1105,
+      "sell_qty": 1096,
+      "kill_switch": false,
+      "events": 13903,
+      "venue_fills": 1462,
+      "throughput_eps": 231.7,
+      "decisions": 2780,
+      "decisions_p50_us": 24.57,
+      "decisions_p95_us": 38.61,
+      "decisions_p99_us": 43.11,
+      "decisions_max_us": 121.8,
+      "quotes_placed": 1308,
+      "cancels": 956,
+      "pulls": 0,
+      "ttl_refreshes": 2,
+      "requotes": 929,
+      "clamp_adjusts": 9,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8419,
+      "sharpe_ep": 7.4422,
+      "max_drawdown_ticks": 234,
+      "profit_factor": 3.0766,
+      "toxicity_mean": 0.0741,
+      "edge_at_fill_ticks": 4.8869,
+      "adverse_cost_ticks": 0.7917,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 13,
+          "actions": 14,
+          "end_position": -3,
+          "pnl_ticks": 90
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 421,
+          "actions": 276,
+          "end_position": -118,
+          "pnl_ticks": -12649
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 627,
+          "actions": 279,
+          "end_position": -27,
+          "pnl_ticks": -19307
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 7,
+      "pnl_ticks": 15094,
+      "pnl_ccy": 150.94,
+      "realised_ccy": 150.358654,
+      "unrealised_ccy": 0.581346,
+      "end_position": 28,
+      "max_abs_position": 32,
+      "fills": 882,
+      "buy_qty": 1743,
+      "sell_qty": 1715,
+      "kill_switch": false,
+      "events": 19254,
+      "venue_fills": 2609,
+      "throughput_eps": 320.9,
+      "decisions": 2923,
+      "decisions_p50_us": 24.5,
+      "decisions_p95_us": 38.82,
+      "decisions_p99_us": 46.93,
+      "decisions_max_us": 395.95,
+      "quotes_placed": 1617,
+      "cancels": 1079,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 958,
+      "clamp_adjusts": 2,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6306,
+      "sharpe_ep": 9.4105,
+      "max_drawdown_ticks": 310,
+      "profit_factor": 3.5123,
+      "toxicity_mean": 0.0555,
+      "edge_at_fill_ticks": 6.1555,
+      "adverse_cost_ticks": 1.0352,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 20,
+          "actions": 18,
+          "end_position": -3,
+          "pnl_ticks": 178
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 567,
+          "actions": 414,
+          "end_position": 7,
+          "pnl_ticks": -20896
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 717,
+          "actions": 380,
+          "end_position": 108,
+          "pnl_ticks": -23655
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 13,
+      "pnl_ticks": 14874,
+      "pnl_ccy": 148.74,
+      "realised_ccy": 148.66,
+      "unrealised_ccy": 0.08,
+      "end_position": -18,
+      "max_abs_position": 22,
+      "fills": 756,
+      "buy_qty": 1536,
+      "sell_qty": 1554,
+      "kill_switch": false,
+      "events": 18638,
+      "venue_fills": 2446,
+      "throughput_eps": 310.6,
+      "decisions": 2848,
+      "decisions_p50_us": 24.03,
+      "decisions_p95_us": 38.51,
+      "decisions_p99_us": 44.3,
+      "decisions_max_us": 3360.84,
+      "quotes_placed": 1505,
+      "cancels": 1027,
+      "pulls": 0,
+      "ttl_refreshes": 5,
+      "requotes": 898,
+      "clamp_adjusts": 6,
+      "risk_rejects": 5,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6389,
+      "sharpe_ep": 9.9939,
+      "max_drawdown_ticks": 240,
+      "profit_factor": 3.9017,
+      "toxicity_mean": 0.0792,
+      "edge_at_fill_ticks": 6.5814,
+      "adverse_cost_ticks": 0.7411,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 13,
+          "actions": 14,
+          "end_position": -13,
+          "pnl_ticks": 481
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 523,
+          "actions": 380,
+          "end_position": 35,
+          "pnl_ticks": -17379
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 662,
+          "actions": 356,
+          "end_position": 96,
+          "pnl_ticks": -21115
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 21,
+      "pnl_ticks": 16726,
+      "pnl_ccy": 167.26,
+      "realised_ccy": 166.96,
+      "unrealised_ccy": 0.3,
+      "end_position": 14,
+      "max_abs_position": 24,
+      "fills": 824,
+      "buy_qty": 1629,
+      "sell_qty": 1615,
+      "kill_switch": false,
+      "events": 19367,
+      "venue_fills": 2567,
+      "throughput_eps": 322.8,
+      "decisions": 2912,
+      "decisions_p50_us": 24.02,
+      "decisions_p95_us": 38.44,
+      "decisions_p99_us": 46.02,
+      "decisions_max_us": 192.72,
+      "quotes_placed": 1497,
+      "cancels": 987,
+      "pulls": 0,
+      "ttl_refreshes": 6,
+      "requotes": 868,
+      "clamp_adjusts": 4,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6839,
+      "sharpe_ep": 10.7348,
+      "max_drawdown_ticks": 249,
+      "profit_factor": 4.8566,
+      "toxicity_mean": 0.1002,
+      "edge_at_fill_ticks": 7.0326,
+      "adverse_cost_ticks": 1.2235,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 5,
+          "actions": 6,
+          "end_position": 7,
+          "pnl_ticks": -470
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 500,
+          "actions": 363,
+          "end_position": -125,
+          "pnl_ticks": -12618
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 610,
+          "actions": 325,
+          "end_position": -137,
+          "pnl_ticks": -15317
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 7,
+      "pnl_ticks": 18045,
+      "pnl_ccy": 180.45,
+      "realised_ccy": 179.98,
+      "unrealised_ccy": 0.47,
+      "end_position": 15,
+      "max_abs_position": 27,
+      "fills": 1051,
+      "buy_qty": 2109,
+      "sell_qty": 2094,
+      "kill_switch": false,
+      "events": 20458,
+      "venue_fills": 2858,
+      "throughput_eps": 341.0,
+      "decisions": 2968,
+      "decisions_p50_us": 24.5,
+      "decisions_p95_us": 38.83,
+      "decisions_p99_us": 45.37,
+      "decisions_max_us": 2869.42,
+      "quotes_placed": 1862,
+      "cancels": 1211,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1095,
+      "clamp_adjusts": 3,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5724,
+      "sharpe_ep": 10.7075,
+      "max_drawdown_ticks": 517,
+      "profit_factor": 3.9985,
+      "toxicity_mean": 0.0809,
+      "edge_at_fill_ticks": 6.5091,
+      "adverse_cost_ticks": 1.5457,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 25,
+          "actions": 25,
+          "end_position": 46,
+          "pnl_ticks": 819
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 712,
+          "actions": 507,
+          "end_position": 184,
+          "pnl_ticks": -22562
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 758,
+          "actions": 412,
+          "end_position": 24,
+          "pnl_ticks": -27452
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 13,
+      "pnl_ticks": 18157,
+      "pnl_ccy": 181.57,
+      "realised_ccy": 180.63,
+      "unrealised_ccy": 0.94,
+      "end_position": -13,
+      "max_abs_position": 30,
+      "fills": 945,
+      "buy_qty": 1890,
+      "sell_qty": 1903,
+      "kill_switch": false,
+      "events": 20603,
+      "venue_fills": 2862,
+      "throughput_eps": 343.4,
+      "decisions": 2920,
+      "decisions_p50_us": 24.14,
+      "decisions_p95_us": 38.64,
+      "decisions_p99_us": 43.82,
+      "decisions_max_us": 164.36,
+      "quotes_placed": 1771,
+      "cancels": 1162,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1019,
+      "clamp_adjusts": 5,
+      "risk_rejects": 7,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5541,
+      "sharpe_ep": 10.7676,
+      "max_drawdown_ticks": 276,
+      "profit_factor": 3.9276,
+      "toxicity_mean": 0.1104,
+      "edge_at_fill_ticks": 7.0159,
+      "adverse_cost_ticks": 1.3432,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 9,
+          "actions": 11,
+          "end_position": 9,
+          "pnl_ticks": 1006
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 722,
+          "actions": 507,
+          "end_position": 140,
+          "pnl_ticks": -958
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 731,
+          "actions": 409,
+          "end_position": 278,
+          "pnl_ticks": -2495
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 21,
+      "pnl_ticks": 18961,
+      "pnl_ccy": 189.61,
+      "realised_ccy": 190.105,
+      "unrealised_ccy": -0.495,
+      "end_position": 12,
+      "max_abs_position": 28,
+      "fills": 1011,
+      "buy_qty": 2004,
+      "sell_qty": 1992,
+      "kill_switch": false,
+      "events": 21070,
+      "venue_fills": 2988,
+      "throughput_eps": 351.2,
+      "decisions": 2958,
+      "decisions_p50_us": 23.87,
+      "decisions_p95_us": 38.15,
+      "decisions_p99_us": 44.14,
+      "decisions_max_us": 104.38,
+      "quotes_placed": 1810,
+      "cancels": 1186,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1034,
+      "clamp_adjusts": 8,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5491,
+      "sharpe_ep": 10.7026,
+      "max_drawdown_ticks": 465,
+      "profit_factor": 3.8483,
+      "toxicity_mean": 0.0983,
+      "edge_at_fill_ticks": 7.0688,
+      "adverse_cost_ticks": 1.2783,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 19,
+          "actions": 17,
+          "end_position": 27,
+          "pnl_ticks": 435
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 677,
+          "actions": 484,
+          "end_position": 223,
+          "pnl_ticks": -18616
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 765,
+          "actions": 421,
+          "end_position": 166,
+          "pnl_ticks": -23256
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 7,
+      "pnl_ticks": 17649,
+      "pnl_ccy": 176.49,
+      "realised_ccy": 176.618,
+      "unrealised_ccy": -0.128,
+      "end_position": 5,
+      "max_abs_position": 26,
+      "fills": 1151,
+      "buy_qty": 2315,
+      "sell_qty": 2310,
+      "kill_switch": false,
+      "events": 20286,
+      "venue_fills": 2909,
+      "throughput_eps": 338.1,
+      "decisions": 2965,
+      "decisions_p50_us": 24.1,
+      "decisions_p95_us": 38.02,
+      "decisions_p99_us": 42.54,
+      "decisions_max_us": 251.66,
+      "quotes_placed": 1878,
+      "cancels": 1145,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1044,
+      "clamp_adjusts": 4,
+      "risk_rejects": 15,
+      "exchange_rejects": {},
+      "quote_uptime": 0.574,
+      "sharpe_ep": 11.4251,
+      "max_drawdown_ticks": 266,
+      "profit_factor": 4.3369,
+      "toxicity_mean": 0.0544,
+      "edge_at_fill_ticks": 5.5727,
+      "adverse_cost_ticks": 0.9539,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 43,
+          "actions": 42,
+          "end_position": -19,
+          "pnl_ticks": -261
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 696,
+          "actions": 494,
+          "end_position": 37,
+          "pnl_ticks": -22778
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 804,
+          "actions": 438,
+          "end_position": -74,
+          "pnl_ticks": -28131
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 13,
+      "pnl_ticks": 15380,
+      "pnl_ccy": 153.8,
+      "realised_ccy": 153.8,
+      "unrealised_ccy": 0.0,
+      "end_position": 0,
+      "max_abs_position": 29,
+      "fills": 958,
+      "buy_qty": 1906,
+      "sell_qty": 1906,
+      "kill_switch": false,
+      "events": 19554,
+      "venue_fills": 2723,
+      "throughput_eps": 325.9,
+      "decisions": 2883,
+      "decisions_p50_us": 23.91,
+      "decisions_p95_us": 38.07,
+      "decisions_p99_us": 44.54,
+      "decisions_max_us": 3587.74,
+      "quotes_placed": 1695,
+      "cancels": 1088,
+      "pulls": 0,
+      "ttl_refreshes": 2,
+      "requotes": 977,
+      "clamp_adjusts": 7,
+      "risk_rejects": 14,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5641,
+      "sharpe_ep": 9.4653,
+      "max_drawdown_ticks": 423,
+      "profit_factor": 3.3779,
+      "toxicity_mean": 0.0601,
+      "edge_at_fill_ticks": 6.3553,
+      "adverse_cost_ticks": 1.4529,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 20,
+          "actions": 22,
+          "end_position": 31,
+          "pnl_ticks": 3682
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 671,
+          "actions": 461,
+          "end_position": -1,
+          "pnl_ticks": -22384
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 765,
+          "actions": 402,
+          "end_position": 35,
+          "pnl_ticks": -28147
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 21,
+      "pnl_ticks": 17326,
+      "pnl_ccy": 173.26,
+      "realised_ccy": 173.073469,
+      "unrealised_ccy": 0.186531,
+      "end_position": 1,
+      "max_abs_position": 30,
+      "fills": 1037,
+      "buy_qty": 2051,
+      "sell_qty": 2050,
+      "kill_switch": false,
+      "events": 20438,
+      "venue_fills": 2920,
+      "throughput_eps": 340.6,
+      "decisions": 2940,
+      "decisions_p50_us": 24.38,
+      "decisions_p95_us": 38.57,
+      "decisions_p99_us": 43.7,
+      "decisions_max_us": 224.44,
+      "quotes_placed": 1882,
+      "cancels": 1229,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1113,
+      "clamp_adjusts": 3,
+      "risk_rejects": 2,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5691,
+      "sharpe_ep": 9.9326,
+      "max_drawdown_ticks": 327,
+      "profit_factor": 3.6456,
+      "toxicity_mean": 0.0749,
+      "edge_at_fill_ticks": 6.369,
+      "adverse_cost_ticks": 1.1311,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 29,
+          "actions": 29,
+          "end_position": 37,
+          "pnl_ticks": 1183
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 693,
+          "actions": 489,
+          "end_position": 182,
+          "pnl_ticks": -13404
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 842,
+          "actions": 436,
+          "end_position": -77,
+          "pnl_ticks": -29949
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 7,
+      "pnl_ticks": 7098,
+      "pnl_ccy": 70.98,
+      "realised_ccy": 70.98,
+      "unrealised_ccy": 0.0,
+      "end_position": 0,
+      "max_abs_position": 24,
+      "fills": 600,
+      "buy_qty": 1308,
+      "sell_qty": 1308,
+      "kill_switch": false,
+      "events": 13742,
+      "venue_fills": 1474,
+      "throughput_eps": 229.0,
+      "decisions": 2801,
+      "decisions_p50_us": 24.19,
+      "decisions_p95_us": 38.42,
+      "decisions_p99_us": 45.58,
+      "decisions_max_us": 103.0,
+      "quotes_placed": 1285,
+      "cancels": 860,
+      "pulls": 0,
+      "ttl_refreshes": 9,
+      "requotes": 828,
+      "clamp_adjusts": 13,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.827,
+      "sharpe_ep": 8.2163,
+      "max_drawdown_ticks": 206,
+      "profit_factor": 3.0767,
+      "toxicity_mean": 0.0582,
+      "edge_at_fill_ticks": 3.933,
+      "adverse_cost_ticks": 0.3819,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 40,
+          "actions": 41,
+          "end_position": 9,
+          "pnl_ticks": 387
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 487,
+          "actions": 302,
+          "end_position": 11,
+          "pnl_ticks": -15074
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 547,
+          "actions": 271,
+          "end_position": 29,
+          "pnl_ticks": -16593
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 13,
+      "pnl_ticks": 8022,
+      "pnl_ccy": 80.22,
+      "realised_ccy": 79.69,
+      "unrealised_ccy": 0.53,
+      "end_position": -14,
+      "max_abs_position": 26,
+      "fills": 662,
+      "buy_qty": 1445,
+      "sell_qty": 1459,
+      "kill_switch": false,
+      "events": 14404,
+      "venue_fills": 1620,
+      "throughput_eps": 240.1,
+      "decisions": 2793,
+      "decisions_p50_us": 24.67,
+      "decisions_p95_us": 39.5,
+      "decisions_p99_us": 45.85,
+      "decisions_max_us": 65.41,
+      "quotes_placed": 1475,
+      "cancels": 1003,
+      "pulls": 0,
+      "ttl_refreshes": 9,
+      "requotes": 972,
+      "clamp_adjusts": 29,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8087,
+      "sharpe_ep": 7.8042,
+      "max_drawdown_ticks": 243,
+      "profit_factor": 3.1144,
+      "toxicity_mean": 0.0912,
+      "edge_at_fill_ticks": 3.9897,
+      "adverse_cost_ticks": 0.3241,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 44,
+          "actions": 46,
+          "end_position": -7,
+          "pnl_ticks": 386
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 474,
+          "actions": 306,
+          "end_position": 3,
+          "pnl_ticks": -15213
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 680,
+          "actions": 330,
+          "end_position": -48,
+          "pnl_ticks": -20397
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 21,
+      "pnl_ticks": 8032,
+      "pnl_ccy": 80.32,
+      "realised_ccy": 79.908273,
+      "unrealised_ccy": 0.411727,
+      "end_position": 6,
+      "max_abs_position": 28,
+      "fills": 667,
+      "buy_qty": 1424,
+      "sell_qty": 1418,
+      "kill_switch": false,
+      "events": 14337,
+      "venue_fills": 1634,
+      "throughput_eps": 238.9,
+      "decisions": 2780,
+      "decisions_p50_us": 24.61,
+      "decisions_p95_us": 38.59,
+      "decisions_p99_us": 44.47,
+      "decisions_max_us": 256.44,
+      "quotes_placed": 1437,
+      "cancels": 967,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 940,
+      "clamp_adjusts": 18,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8136,
+      "sharpe_ep": 7.8351,
+      "max_drawdown_ticks": 154,
+      "profit_factor": 2.9985,
+      "toxicity_mean": 0.0742,
+      "edge_at_fill_ticks": 4.095,
+      "adverse_cost_ticks": 0.4264,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 35,
+          "actions": 37,
+          "end_position": -21,
+          "pnl_ticks": 300
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 501,
+          "actions": 316,
+          "end_position": -46,
+          "pnl_ticks": -15762
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 683,
+          "actions": 334,
+          "end_position": -89,
+          "pnl_ticks": -21032
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 7,
+      "pnl_ticks": 15184,
+      "pnl_ccy": 151.84,
+      "realised_ccy": 151.447149,
+      "unrealised_ccy": 0.392851,
+      "end_position": 11,
+      "max_abs_position": 23,
+      "fills": 1026,
+      "buy_qty": 2051,
+      "sell_qty": 2040,
+      "kill_switch": false,
+      "events": 19552,
+      "venue_fills": 2710,
+      "throughput_eps": 325.9,
+      "decisions": 2928,
+      "decisions_p50_us": 24.32,
+      "decisions_p95_us": 38.98,
+      "decisions_p99_us": 45.83,
+      "decisions_max_us": 162.63,
+      "quotes_placed": 1729,
+      "cancels": 1094,
+      "pulls": 0,
+      "ttl_refreshes": 2,
+      "requotes": 984,
+      "clamp_adjusts": 10,
+      "risk_rejects": 6,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6323,
+      "sharpe_ep": 10.3016,
+      "max_drawdown_ticks": 219,
+      "profit_factor": 3.9581,
+      "toxicity_mean": 0.0601,
+      "edge_at_fill_ticks": 5.3428,
+      "adverse_cost_ticks": 0.6099,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 40,
+          "actions": 39,
+          "end_position": -4,
+          "pnl_ticks": 255
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 583,
+          "actions": 422,
+          "end_position": 25,
+          "pnl_ticks": -19474
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 719,
+          "actions": 397,
+          "end_position": -62,
+          "pnl_ticks": -24176
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 13,
+      "pnl_ticks": 15889,
+      "pnl_ccy": 158.89,
+      "realised_ccy": 159.41,
+      "unrealised_ccy": -0.52,
+      "end_position": -17,
+      "max_abs_position": 26,
+      "fills": 1035,
+      "buy_qty": 2096,
+      "sell_qty": 2113,
+      "kill_switch": false,
+      "events": 19194,
+      "venue_fills": 2630,
+      "throughput_eps": 319.9,
+      "decisions": 2883,
+      "decisions_p50_us": 24.25,
+      "decisions_p95_us": 38.58,
+      "decisions_p99_us": 44.77,
+      "decisions_max_us": 4808.21,
+      "quotes_placed": 1748,
+      "cancels": 1086,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 978,
+      "clamp_adjusts": 12,
+      "risk_rejects": 3,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5591,
+      "sharpe_ep": 10.8597,
+      "max_drawdown_ticks": 247,
+      "profit_factor": 4.2164,
+      "toxicity_mean": 0.0831,
+      "edge_at_fill_ticks": 5.291,
+      "adverse_cost_ticks": 0.6232,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 41,
+          "actions": 42,
+          "end_position": -23,
+          "pnl_ticks": 595
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 565,
+          "actions": 420,
+          "end_position": 66,
+          "pnl_ticks": -18595
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 749,
+          "actions": 398,
+          "end_position": 3,
+          "pnl_ticks": -23281
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 21,
+      "pnl_ticks": 13540,
+      "pnl_ccy": 135.4,
+      "realised_ccy": 134.468095,
+      "unrealised_ccy": 0.931905,
+      "end_position": -19,
+      "max_abs_position": 25,
+      "fills": 1032,
+      "buy_qty": 2083,
+      "sell_qty": 2102,
+      "kill_switch": false,
+      "events": 19542,
+      "venue_fills": 2714,
+      "throughput_eps": 325.7,
+      "decisions": 2920,
+      "decisions_p50_us": 24.25,
+      "decisions_p95_us": 38.54,
+      "decisions_p99_us": 43.44,
+      "decisions_max_us": 174.38,
+      "quotes_placed": 1723,
+      "cancels": 1057,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 960,
+      "clamp_adjusts": 10,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.574,
+      "sharpe_ep": 9.7008,
+      "max_drawdown_ticks": 204,
+      "profit_factor": 3.6059,
+      "toxicity_mean": 0.0764,
+      "edge_at_fill_ticks": 5.1715,
+      "adverse_cost_ticks": 0.9698,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 50,
+          "actions": 53,
+          "end_position": -28,
+          "pnl_ticks": 1215
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 576,
+          "actions": 422,
+          "end_position": -14,
+          "pnl_ticks": -19485
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 763,
+          "actions": 414,
+          "end_position": -38,
+          "pnl_ticks": -25075
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 7,
+      "pnl_ticks": 16135,
+      "pnl_ccy": 161.35,
+      "realised_ccy": 161.163333,
+      "unrealised_ccy": 0.186667,
+      "end_position": -4,
+      "max_abs_position": 26,
+      "fills": 1307,
+      "buy_qty": 2609,
+      "sell_qty": 2613,
+      "kill_switch": false,
+      "events": 21631,
+      "venue_fills": 3206,
+      "throughput_eps": 360.5,
+      "decisions": 3029,
+      "decisions_p50_us": 25.23,
+      "decisions_p95_us": 39.61,
+      "decisions_p99_us": 45.77,
+      "decisions_max_us": 314.11,
+      "quotes_placed": 2150,
+      "cancels": 1323,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1226,
+      "clamp_adjusts": 14,
+      "risk_rejects": 19,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5807,
+      "sharpe_ep": 10.9256,
+      "max_drawdown_ticks": 242,
+      "profit_factor": 3.8813,
+      "toxicity_mean": 0.0922,
+      "edge_at_fill_ticks": 5.2695,
+      "adverse_cost_ticks": 1.2015,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 52,
+          "actions": 53,
+          "end_position": 2,
+          "pnl_ticks": 2836
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 793,
+          "actions": 546,
+          "end_position": 281,
+          "pnl_ticks": -23342
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 939,
+          "actions": 483,
+          "end_position": 237,
+          "pnl_ticks": -29066
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 13,
+      "pnl_ticks": 17700,
+      "pnl_ccy": 177.0,
+      "realised_ccy": 176.790588,
+      "unrealised_ccy": 0.209412,
+      "end_position": 8,
+      "max_abs_position": 32,
+      "fills": 1368,
+      "buy_qty": 2800,
+      "sell_qty": 2792,
+      "kill_switch": false,
+      "events": 21769,
+      "venue_fills": 3238,
+      "throughput_eps": 362.8,
+      "decisions": 3012,
+      "decisions_p50_us": 25.31,
+      "decisions_p95_us": 39.29,
+      "decisions_p99_us": 46.27,
+      "decisions_max_us": 62.04,
+      "quotes_placed": 2143,
+      "cancels": 1258,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 1136,
+      "clamp_adjusts": 11,
+      "risk_rejects": 27,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5674,
+      "sharpe_ep": 11.4067,
+      "max_drawdown_ticks": 302,
+      "profit_factor": 4.048,
+      "toxicity_mean": 0.1006,
+      "edge_at_fill_ticks": 5.1746,
+      "adverse_cost_ticks": 1.0288,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 59,
+          "actions": 65,
+          "end_position": -15,
+          "pnl_ticks": -2021
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 734,
+          "actions": 543,
+          "end_position": 269,
+          "pnl_ticks": 3265
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 916,
+          "actions": 485,
+          "end_position": 179,
+          "pnl_ticks": -13693
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 21,
+      "pnl_ticks": 16880,
+      "pnl_ccy": 168.8,
+      "realised_ccy": 167.171282,
+      "unrealised_ccy": 1.628718,
+      "end_position": -13,
+      "max_abs_position": 29,
+      "fills": 1321,
+      "buy_qty": 2584,
+      "sell_qty": 2597,
+      "kill_switch": false,
+      "events": 21250,
+      "venue_fills": 3091,
+      "throughput_eps": 354.2,
+      "decisions": 2967,
+      "decisions_p50_us": 25.11,
+      "decisions_p95_us": 40.1,
+      "decisions_p99_us": 47.84,
+      "decisions_max_us": 3727.76,
+      "quotes_placed": 2043,
+      "cancels": 1227,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1106,
+      "clamp_adjusts": 10,
+      "risk_rejects": 7,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5241,
+      "sharpe_ep": 11.9317,
+      "max_drawdown_ticks": 311,
+      "profit_factor": 4.3366,
+      "toxicity_mean": 0.0914,
+      "edge_at_fill_ticks": 5.3141,
+      "adverse_cost_ticks": 0.9657,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 55,
+          "actions": 55,
+          "end_position": -38,
+          "pnl_ticks": -1428
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 697,
+          "actions": 524,
+          "end_position": 94,
+          "pnl_ticks": -14635
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 896,
+          "actions": 495,
+          "end_position": 142,
+          "pnl_ticks": -31003
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 7,
+      "pnl_ticks": 14029,
+      "pnl_ccy": 140.29,
+      "realised_ccy": 141.260897,
+      "unrealised_ccy": -0.970897,
+      "end_position": -15,
+      "max_abs_position": 26,
+      "fills": 1245,
+      "buy_qty": 2406,
+      "sell_qty": 2421,
+      "kill_switch": false,
+      "events": 20505,
+      "venue_fills": 2958,
+      "throughput_eps": 341.8,
+      "decisions": 2998,
+      "decisions_p50_us": 24.82,
+      "decisions_p95_us": 39.02,
+      "decisions_p99_us": 46.49,
+      "decisions_max_us": 292.63,
+      "quotes_placed": 1898,
+      "cancels": 1126,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1021,
+      "clamp_adjusts": 4,
+      "risk_rejects": 19,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6007,
+      "sharpe_ep": 9.4169,
+      "max_drawdown_ticks": 401,
+      "profit_factor": 3.3519,
+      "toxicity_mean": 0.0985,
+      "edge_at_fill_ticks": 5.0083,
+      "adverse_cost_ticks": 1.0488,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 52,
+          "actions": 56,
+          "end_position": -1,
+          "pnl_ticks": 149
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 667,
+          "actions": 475,
+          "end_position": 85,
+          "pnl_ticks": -16311
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 844,
+          "actions": 430,
+          "end_position": 40,
+          "pnl_ticks": -25034
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 13,
+      "pnl_ticks": 14979,
+      "pnl_ccy": 149.79,
+      "realised_ccy": 149.526977,
+      "unrealised_ccy": 0.263023,
+      "end_position": -4,
+      "max_abs_position": 32,
+      "fills": 1181,
+      "buy_qty": 2397,
+      "sell_qty": 2401,
+      "kill_switch": false,
+      "events": 20704,
+      "venue_fills": 2978,
+      "throughput_eps": 345.1,
+      "decisions": 2975,
+      "decisions_p50_us": 24.79,
+      "decisions_p95_us": 39.1,
+      "decisions_p99_us": 45.51,
+      "decisions_max_us": 3761.63,
+      "quotes_placed": 1977,
+      "cancels": 1224,
+      "pulls": 0,
+      "ttl_refreshes": 9,
+      "requotes": 1110,
+      "clamp_adjusts": 14,
+      "risk_rejects": 17,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5907,
+      "sharpe_ep": 8.9586,
+      "max_drawdown_ticks": 462,
+      "profit_factor": 3.1429,
+      "toxicity_mean": 0.1127,
+      "edge_at_fill_ticks": 5.1354,
+      "adverse_cost_ticks": 1.045,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 55,
+          "actions": 59,
+          "end_position": -51,
+          "pnl_ticks": -2740
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 687,
+          "actions": 480,
+          "end_position": 188,
+          "pnl_ticks": -12201
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 884,
+          "actions": 468,
+          "end_position": 320,
+          "pnl_ticks": -15424
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 21,
+      "pnl_ticks": 15662,
+      "pnl_ccy": 156.62,
+      "realised_ccy": 154.19,
+      "unrealised_ccy": 2.43,
+      "end_position": -19,
+      "max_abs_position": 32,
+      "fills": 1234,
+      "buy_qty": 2434,
+      "sell_qty": 2453,
+      "kill_switch": false,
+      "events": 20913,
+      "venue_fills": 2992,
+      "throughput_eps": 348.6,
+      "decisions": 2979,
+      "decisions_p50_us": 24.95,
+      "decisions_p95_us": 39.01,
+      "decisions_p99_us": 45.64,
+      "decisions_max_us": 162.54,
+      "quotes_placed": 1980,
+      "cancels": 1195,
+      "pulls": 0,
+      "ttl_refreshes": 2,
+      "requotes": 1091,
+      "clamp_adjusts": 12,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5657,
+      "sharpe_ep": 9.6768,
+      "max_drawdown_ticks": 306,
+      "profit_factor": 3.6243,
+      "toxicity_mean": 0.0911,
+      "edge_at_fill_ticks": 5.3251,
+      "adverse_cost_ticks": 1.253,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 58,
+          "actions": 61,
+          "end_position": 65,
+          "pnl_ticks": 4922
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 663,
+          "actions": 480,
+          "end_position": 102,
+          "pnl_ticks": -19683
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 849,
+          "actions": 450,
+          "end_position": 116,
+          "pnl_ticks": -24858
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 7,
+      "pnl_ticks": 5852,
+      "pnl_ccy": 58.52,
+      "realised_ccy": 58.63,
+      "unrealised_ccy": -0.11,
+      "end_position": 14,
+      "max_abs_position": 30,
+      "fills": 512,
+      "buy_qty": 1074,
+      "sell_qty": 1060,
+      "kill_switch": false,
+      "events": 13187,
+      "venue_fills": 1296,
+      "throughput_eps": 219.8,
+      "decisions": 2779,
+      "decisions_p50_us": 24.05,
+      "decisions_p95_us": 38.32,
+      "decisions_p99_us": 44.02,
+      "decisions_max_us": 2484.82,
+      "quotes_placed": 1151,
+      "cancels": 793,
+      "pulls": 0,
+      "ttl_refreshes": 6,
+      "requotes": 764,
+      "clamp_adjusts": 12,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8369,
+      "sharpe_ep": 5.9759,
+      "max_drawdown_ticks": 300,
+      "profit_factor": 2.4347,
+      "toxicity_mean": 0.0786,
+      "edge_at_fill_ticks": 4.3234,
+      "adverse_cost_ticks": 0.4401,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 35,
+          "actions": 35,
+          "end_position": 27,
+          "pnl_ticks": 359
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 385,
+          "actions": 241,
+          "end_position": 110,
+          "pnl_ticks": -11716
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 493,
+          "actions": 239,
+          "end_position": -137,
+          "pnl_ticks": -15508
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 13,
+      "pnl_ticks": 6950,
+      "pnl_ccy": 69.5,
+      "realised_ccy": 69.183175,
+      "unrealised_ccy": 0.316825,
+      "end_position": -7,
+      "max_abs_position": 33,
+      "fills": 605,
+      "buy_qty": 1235,
+      "sell_qty": 1242,
+      "kill_switch": false,
+      "events": 13717,
+      "venue_fills": 1421,
+      "throughput_eps": 228.6,
+      "decisions": 2806,
+      "decisions_p50_us": 24.61,
+      "decisions_p95_us": 38.99,
+      "decisions_p99_us": 45.22,
+      "decisions_max_us": 233.64,
+      "quotes_placed": 1237,
+      "cancels": 802,
+      "pulls": 0,
+      "ttl_refreshes": 10,
+      "requotes": 775,
+      "clamp_adjusts": 11,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8186,
+      "sharpe_ep": 6.8471,
+      "max_drawdown_ticks": 370,
+      "profit_factor": 2.6865,
+      "toxicity_mean": 0.0817,
+      "edge_at_fill_ticks": 4.3617,
+      "adverse_cost_ticks": 0.2163,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 34,
+          "actions": 36,
+          "end_position": 31,
+          "pnl_ticks": 202
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 442,
+          "actions": 269,
+          "end_position": -44,
+          "pnl_ticks": -13151
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 525,
+          "actions": 265,
+          "end_position": 0,
+          "pnl_ticks": -15835
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 21,
+      "pnl_ticks": 6471,
+      "pnl_ccy": 64.71,
+      "realised_ccy": 64.79,
+      "unrealised_ccy": -0.08,
+      "end_position": -4,
+      "max_abs_position": 32,
+      "fills": 604,
+      "buy_qty": 1231,
+      "sell_qty": 1235,
+      "kill_switch": false,
+      "events": 14119,
+      "venue_fills": 1585,
+      "throughput_eps": 235.3,
+      "decisions": 2795,
+      "decisions_p50_us": 24.21,
+      "decisions_p95_us": 38.33,
+      "decisions_p99_us": 43.26,
+      "decisions_max_us": 57.94,
+      "quotes_placed": 1357,
+      "cancels": 937,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 903,
+      "clamp_adjusts": 13,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8087,
+      "sharpe_ep": 5.3812,
+      "max_drawdown_ticks": 367,
+      "profit_factor": 2.2347,
+      "toxicity_mean": 0.0769,
+      "edge_at_fill_ticks": 4.2181,
+      "adverse_cost_ticks": 0.6881,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 46,
+          "actions": 48,
+          "end_position": -62,
+          "pnl_ticks": 73
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 493,
+          "actions": 297,
+          "end_position": 93,
+          "pnl_ticks": -15029
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 632,
+          "actions": 303,
+          "end_position": 83,
+          "pnl_ticks": -18278
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 7,
+      "pnl_ticks": 15716,
+      "pnl_ccy": 157.16,
+      "realised_ccy": 157.13,
+      "unrealised_ccy": 0.03,
+      "end_position": 9,
+      "max_abs_position": 30,
+      "fills": 973,
+      "buy_qty": 1861,
+      "sell_qty": 1852,
+      "kill_switch": false,
+      "events": 18935,
+      "venue_fills": 2529,
+      "throughput_eps": 315.6,
+      "decisions": 2961,
+      "decisions_p50_us": 24.24,
+      "decisions_p95_us": 38.65,
+      "decisions_p99_us": 45.26,
+      "decisions_max_us": 243.52,
+      "quotes_placed": 1640,
+      "cancels": 1041,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 942,
+      "clamp_adjusts": 7,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6506,
+      "sharpe_ep": 10.8996,
+      "max_drawdown_ticks": 444,
+      "profit_factor": 4.5557,
+      "toxicity_mean": 0.0617,
+      "edge_at_fill_ticks": 5.949,
+      "adverse_cost_ticks": 0.6745,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 25,
+          "actions": 27,
+          "end_position": 63,
+          "pnl_ticks": -32
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 581,
+          "actions": 405,
+          "end_position": -30,
+          "pnl_ticks": -18719
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 623,
+          "actions": 347,
+          "end_position": -114,
+          "pnl_ticks": -19788
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 13,
+      "pnl_ticks": 15172,
+      "pnl_ccy": 151.72,
+      "realised_ccy": 151.411739,
+      "unrealised_ccy": 0.308261,
+      "end_position": 8,
+      "max_abs_position": 30,
+      "fills": 958,
+      "buy_qty": 1888,
+      "sell_qty": 1880,
+      "kill_switch": false,
+      "events": 19330,
+      "venue_fills": 2588,
+      "throughput_eps": 322.2,
+      "decisions": 2911,
+      "decisions_p50_us": 24.51,
+      "decisions_p95_us": 39.59,
+      "decisions_p99_us": 46.17,
+      "decisions_max_us": 251.22,
+      "quotes_placed": 1705,
+      "cancels": 1097,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 998,
+      "clamp_adjusts": 9,
+      "risk_rejects": 12,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6073,
+      "sharpe_ep": 9.4735,
+      "max_drawdown_ticks": 294,
+      "profit_factor": 3.5132,
+      "toxicity_mean": 0.0675,
+      "edge_at_fill_ticks": 5.8058,
+      "adverse_cost_ticks": 0.9891,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 20,
+          "actions": 22,
+          "end_position": -41,
+          "pnl_ticks": 288
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 565,
+          "actions": 399,
+          "end_position": -67,
+          "pnl_ticks": -16097
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 686,
+          "actions": 376,
+          "end_position": -39,
+          "pnl_ticks": -24485
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 21,
+      "pnl_ticks": 16338,
+      "pnl_ccy": 163.38,
+      "realised_ccy": 164.112,
+      "unrealised_ccy": -0.732,
+      "end_position": -16,
+      "max_abs_position": 30,
+      "fills": 1097,
+      "buy_qty": 2111,
+      "sell_qty": 2127,
+      "kill_switch": false,
+      "events": 20161,
+      "venue_fills": 2891,
+      "throughput_eps": 336.0,
+      "decisions": 2905,
+      "decisions_p50_us": 24.72,
+      "decisions_p95_us": 40.03,
+      "decisions_p99_us": 52.09,
+      "decisions_max_us": 361.21,
+      "quotes_placed": 1810,
+      "cancels": 1110,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 998,
+      "clamp_adjusts": 7,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.619,
+      "sharpe_ep": 10.2288,
+      "max_drawdown_ticks": 376,
+      "profit_factor": 3.6592,
+      "toxicity_mean": 0.0552,
+      "edge_at_fill_ticks": 5.6481,
+      "adverse_cost_ticks": 0.6365,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 26,
+          "actions": 28,
+          "end_position": 2,
+          "pnl_ticks": 483
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 679,
+          "actions": 443,
+          "end_position": -60,
+          "pnl_ticks": -20211
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 760,
+          "actions": 423,
+          "end_position": -12,
+          "pnl_ticks": -29749
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 7,
+      "pnl_ticks": 18299,
+      "pnl_ccy": 182.99,
+      "realised_ccy": 182.085,
+      "unrealised_ccy": 0.905,
+      "end_position": -16,
+      "max_abs_position": 31,
+      "fills": 1135,
+      "buy_qty": 2127,
+      "sell_qty": 2143,
+      "kill_switch": false,
+      "events": 21146,
+      "venue_fills": 3033,
+      "throughput_eps": 352.4,
+      "decisions": 2966,
+      "decisions_p50_us": 25.18,
+      "decisions_p95_us": 40.83,
+      "decisions_p99_us": 51.37,
+      "decisions_max_us": 92.42,
+      "quotes_placed": 1925,
+      "cancels": 1212,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1093,
+      "clamp_adjusts": 4,
+      "risk_rejects": 1,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5574,
+      "sharpe_ep": 9.6758,
+      "max_drawdown_ticks": 353,
+      "profit_factor": 3.5212,
+      "toxicity_mean": 0.0998,
+      "edge_at_fill_ticks": 6.5568,
+      "adverse_cost_ticks": 1.2177,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 23,
+          "actions": 22,
+          "end_position": 32,
+          "pnl_ticks": 1317
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 685,
+          "actions": 496,
+          "end_position": 233,
+          "pnl_ticks": -12732
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 830,
+          "actions": 424,
+          "end_position": 64,
+          "pnl_ticks": -24390
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 13,
+      "pnl_ticks": 17503,
+      "pnl_ccy": 175.03,
+      "realised_ccy": 174.83154,
+      "unrealised_ccy": 0.19846,
+      "end_position": -3,
+      "max_abs_position": 32,
+      "fills": 1122,
+      "buy_qty": 2218,
+      "sell_qty": 2221,
+      "kill_switch": false,
+      "events": 20355,
+      "venue_fills": 2857,
+      "throughput_eps": 339.2,
+      "decisions": 2971,
+      "decisions_p50_us": 24.55,
+      "decisions_p95_us": 39.91,
+      "decisions_p99_us": 49.83,
+      "decisions_max_us": 313.98,
+      "quotes_placed": 1875,
+      "cancels": 1123,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 992,
+      "clamp_adjusts": 11,
+      "risk_rejects": 15,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5025,
+      "sharpe_ep": 8.4333,
+      "max_drawdown_ticks": 512,
+      "profit_factor": 2.7759,
+      "toxicity_mean": 0.0814,
+      "edge_at_fill_ticks": 5.9022,
+      "adverse_cost_ticks": 0.8727,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 24,
+          "actions": 26,
+          "end_position": 13,
+          "pnl_ticks": 1785
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 704,
+          "actions": 512,
+          "end_position": 23,
+          "pnl_ticks": -25311
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 827,
+          "actions": 450,
+          "end_position": 142,
+          "pnl_ticks": -12600
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 21,
+      "pnl_ticks": 19991,
+      "pnl_ccy": 199.91,
+      "realised_ccy": 199.87,
+      "unrealised_ccy": 0.04,
+      "end_position": -4,
+      "max_abs_position": 29,
+      "fills": 1204,
+      "buy_qty": 2378,
+      "sell_qty": 2382,
+      "kill_switch": false,
+      "events": 21115,
+      "venue_fills": 3085,
+      "throughput_eps": 351.9,
+      "decisions": 2928,
+      "decisions_p50_us": 24.75,
+      "decisions_p95_us": 39.84,
+      "decisions_p99_us": 48.44,
+      "decisions_max_us": 180.78,
+      "quotes_placed": 1922,
+      "cancels": 1167,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1032,
+      "clamp_adjusts": 8,
+      "risk_rejects": 7,
+      "exchange_rejects": {},
+      "quote_uptime": 0.4942,
+      "sharpe_ep": 11.234,
+      "max_drawdown_ticks": 438,
+      "profit_factor": 4.0239,
+      "toxicity_mean": 0.0738,
+      "edge_at_fill_ticks": 6.1011,
+      "adverse_cost_ticks": 0.7258,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 33,
+          "actions": 35,
+          "end_position": 26,
+          "pnl_ticks": 1242
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 705,
+          "actions": 506,
+          "end_position": 108,
+          "pnl_ticks": -16638
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 860,
+          "actions": 456,
+          "end_position": 231,
+          "pnl_ticks": -22610
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 7,
+      "pnl_ticks": 15903,
+      "pnl_ccy": 159.03,
+      "realised_ccy": 158.88,
+      "unrealised_ccy": 0.15,
+      "end_position": 3,
+      "max_abs_position": 33,
+      "fills": 1204,
+      "buy_qty": 2342,
+      "sell_qty": 2339,
+      "kill_switch": false,
+      "events": 20484,
+      "venue_fills": 2897,
+      "throughput_eps": 341.4,
+      "decisions": 2989,
+      "decisions_p50_us": 24.85,
+      "decisions_p95_us": 38.88,
+      "decisions_p99_us": 44.3,
+      "decisions_max_us": 136.79,
+      "quotes_placed": 1926,
+      "cancels": 1164,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1074,
+      "clamp_adjusts": 7,
+      "risk_rejects": 26,
+      "exchange_rejects": {},
+      "quote_uptime": 0.584,
+      "sharpe_ep": 9.7716,
+      "max_drawdown_ticks": 642,
+      "profit_factor": 3.5416,
+      "toxicity_mean": 0.0645,
+      "edge_at_fill_ticks": 5.2912,
+      "adverse_cost_ticks": 0.856,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 51,
+          "actions": 48,
+          "end_position": 11,
+          "pnl_ticks": -148
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 673,
+          "actions": 491,
+          "end_position": 66,
+          "pnl_ticks": -20506
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 803,
+          "actions": 430,
+          "end_position": 61,
+          "pnl_ticks": -26151
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 13,
+      "pnl_ticks": 16815,
+      "pnl_ccy": 168.15,
+      "realised_ccy": 167.87,
+      "unrealised_ccy": 0.28,
+      "end_position": -8,
+      "max_abs_position": 32,
+      "fills": 1150,
+      "buy_qty": 2249,
+      "sell_qty": 2257,
+      "kill_switch": false,
+      "events": 20640,
+      "venue_fills": 2930,
+      "throughput_eps": 344.0,
+      "decisions": 2970,
+      "decisions_p50_us": 24.82,
+      "decisions_p95_us": 39.33,
+      "decisions_p99_us": 46.53,
+      "decisions_max_us": 220.01,
+      "quotes_placed": 1961,
+      "cancels": 1230,
+      "pulls": 0,
+      "ttl_refreshes": 4,
+      "requotes": 1133,
+      "clamp_adjusts": 9,
+      "risk_rejects": 3,
+      "exchange_rejects": {},
+      "quote_uptime": 0.589,
+      "sharpe_ep": 10.4009,
+      "max_drawdown_ticks": 329,
+      "profit_factor": 3.8437,
+      "toxicity_mean": 0.08,
+      "edge_at_fill_ticks": 5.8405,
+      "adverse_cost_ticks": 1.1648,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 19,
+          "actions": 21,
+          "end_position": 12,
+          "pnl_ticks": 591
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 686,
+          "actions": 474,
+          "end_position": 129,
+          "pnl_ticks": -18559
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 842,
+          "actions": 433,
+          "end_position": 234,
+          "pnl_ticks": -12737
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 21,
+      "pnl_ticks": 18175,
+      "pnl_ccy": 181.75,
+      "realised_ccy": 180.263427,
+      "unrealised_ccy": 1.486573,
+      "end_position": -10,
+      "max_abs_position": 32,
+      "fills": 1183,
+      "buy_qty": 2248,
+      "sell_qty": 2258,
+      "kill_switch": false,
+      "events": 20650,
+      "venue_fills": 2992,
+      "throughput_eps": 344.2,
+      "decisions": 2956,
+      "decisions_p50_us": 24.86,
+      "decisions_p95_us": 39.96,
+      "decisions_p99_us": 47.39,
+      "decisions_max_us": 281.14,
+      "quotes_placed": 1903,
+      "cancels": 1172,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1050,
+      "clamp_adjusts": 9,
+      "risk_rejects": 11,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5624,
+      "sharpe_ep": 11.0383,
+      "max_drawdown_ticks": 242,
+      "profit_factor": 3.9216,
+      "toxicity_mean": 0.0762,
+      "edge_at_fill_ticks": 5.9034,
+      "adverse_cost_ticks": 0.7917,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 33,
+          "actions": 28,
+          "end_position": -24,
+          "pnl_ticks": -259
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 673,
+          "actions": 478,
+          "end_position": 177,
+          "pnl_ticks": -21217
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 815,
+          "actions": 443,
+          "end_position": 264,
+          "pnl_ticks": -22561
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 7,
+      "pnl_ticks": 6322,
+      "pnl_ccy": 63.22,
+      "realised_ccy": 63.18,
+      "unrealised_ccy": 0.04,
+      "end_position": -2,
+      "max_abs_position": 27,
+      "fills": 616,
+      "buy_qty": 1323,
+      "sell_qty": 1325,
+      "kill_switch": false,
+      "events": 13356,
+      "venue_fills": 1339,
+      "throughput_eps": 222.6,
+      "decisions": 2811,
+      "decisions_p50_us": 24.26,
+      "decisions_p95_us": 38.21,
+      "decisions_p99_us": 43.9,
+      "decisions_max_us": 56.86,
+      "quotes_placed": 1179,
+      "cancels": 745,
+      "pulls": 0,
+      "ttl_refreshes": 7,
+      "requotes": 721,
+      "clamp_adjusts": 35,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8286,
+      "sharpe_ep": 7.7775,
+      "max_drawdown_ticks": 180,
+      "profit_factor": 3.1967,
+      "toxicity_mean": 0.0909,
+      "edge_at_fill_ticks": 3.3071,
+      "adverse_cost_ticks": 0.1445,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 37,
+          "actions": 37,
+          "end_position": 10,
+          "pnl_ticks": 260
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 407,
+          "actions": 256,
+          "end_position": 17,
+          "pnl_ticks": -12202
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 511,
+          "actions": 262,
+          "end_position": -17,
+          "pnl_ticks": -15005
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 13,
+      "pnl_ticks": 7060,
+      "pnl_ccy": 70.6,
+      "realised_ccy": 69.837343,
+      "unrealised_ccy": 0.762657,
+      "end_position": -14,
+      "max_abs_position": 28,
+      "fills": 655,
+      "buy_qty": 1410,
+      "sell_qty": 1424,
+      "kill_switch": false,
+      "events": 13909,
+      "venue_fills": 1579,
+      "throughput_eps": 231.8,
+      "decisions": 2791,
+      "decisions_p50_us": 24.44,
+      "decisions_p95_us": 38.18,
+      "decisions_p99_us": 43.14,
+      "decisions_max_us": 102.88,
+      "quotes_placed": 1310,
+      "cancels": 840,
+      "pulls": 0,
+      "ttl_refreshes": 11,
+      "requotes": 801,
+      "clamp_adjusts": 51,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.807,
+      "sharpe_ep": 7.3584,
+      "max_drawdown_ticks": 153,
+      "profit_factor": 2.9622,
+      "toxicity_mean": 0.0563,
+      "edge_at_fill_ticks": 3.3147,
+      "adverse_cost_ticks": -0.2022,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 48,
+          "actions": 51,
+          "end_position": -34,
+          "pnl_ticks": 521
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 473,
+          "actions": 287,
+          "end_position": 20,
+          "pnl_ticks": -14493
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 654,
+          "actions": 312,
+          "end_position": 58,
+          "pnl_ticks": -19741
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 21,
+      "pnl_ticks": 8207,
+      "pnl_ccy": 82.07,
+      "realised_ccy": 82.03,
+      "unrealised_ccy": 0.04,
+      "end_position": 4,
+      "max_abs_position": 25,
+      "fills": 742,
+      "buy_qty": 1612,
+      "sell_qty": 1608,
+      "kill_switch": false,
+      "events": 14071,
+      "venue_fills": 1559,
+      "throughput_eps": 234.5,
+      "decisions": 2812,
+      "decisions_p50_us": 24.62,
+      "decisions_p95_us": 38.39,
+      "decisions_p99_us": 43.39,
+      "decisions_max_us": 75.81,
+      "quotes_placed": 1374,
+      "cancels": 850,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 824,
+      "clamp_adjusts": 46,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.7637,
+      "sharpe_ep": 8.7886,
+      "max_drawdown_ticks": 161,
+      "profit_factor": 3.4565,
+      "toxicity_mean": 0.0609,
+      "edge_at_fill_ticks": 3.3319,
+      "adverse_cost_ticks": -0.2303,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 50,
+          "actions": 51,
+          "end_position": -27,
+          "pnl_ticks": 494
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 497,
+          "actions": 315,
+          "end_position": 2,
+          "pnl_ticks": -15463
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 612,
+          "actions": 331,
+          "end_position": -98,
+          "pnl_ticks": -18028
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 7,
+      "pnl_ticks": 10713,
+      "pnl_ccy": 107.13,
+      "realised_ccy": 106.81956,
+      "unrealised_ccy": 0.31044,
+      "end_position": -7,
+      "max_abs_position": 29,
+      "fills": 1394,
+      "buy_qty": 2746,
+      "sell_qty": 2753,
+      "kill_switch": false,
+      "events": 20248,
+      "venue_fills": 2981,
+      "throughput_eps": 337.5,
+      "decisions": 2939,
+      "decisions_p50_us": 25.06,
+      "decisions_p95_us": 38.89,
+      "decisions_p99_us": 45.4,
+      "decisions_max_us": 173.17,
+      "quotes_placed": 1918,
+      "cancels": 1001,
+      "pulls": 0,
+      "ttl_refreshes": 2,
+      "requotes": 916,
+      "clamp_adjusts": 63,
+      "risk_rejects": 30,
+      "exchange_rejects": {},
+      "quote_uptime": 0.579,
+      "sharpe_ep": 8.3588,
+      "max_drawdown_ticks": 335,
+      "profit_factor": 2.869,
+      "toxicity_mean": 0.1044,
+      "edge_at_fill_ticks": 3.307,
+      "adverse_cost_ticks": 0.1932,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 90,
+          "actions": 91,
+          "end_position": 54,
+          "pnl_ticks": 1604
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 595,
+          "actions": 428,
+          "end_position": -74,
+          "pnl_ticks": -16765
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 824,
+          "actions": 445,
+          "end_position": 55,
+          "pnl_ticks": -24133
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 13,
+      "pnl_ticks": 10979,
+      "pnl_ccy": 109.79,
+      "realised_ccy": 109.7,
+      "unrealised_ccy": 0.09,
+      "end_position": 3,
+      "max_abs_position": 30,
+      "fills": 1343,
+      "buy_qty": 2745,
+      "sell_qty": 2742,
+      "kill_switch": false,
+      "events": 20388,
+      "venue_fills": 2904,
+      "throughput_eps": 339.8,
+      "decisions": 2970,
+      "decisions_p50_us": 25.34,
+      "decisions_p95_us": 39.72,
+      "decisions_p99_us": 46.84,
+      "decisions_max_us": 250.7,
+      "quotes_placed": 1989,
+      "cancels": 1089,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 1002,
+      "clamp_adjusts": 49,
+      "risk_rejects": 47,
+      "exchange_rejects": {},
+      "quote_uptime": 0.609,
+      "sharpe_ep": 7.9436,
+      "max_drawdown_ticks": 428,
+      "profit_factor": 2.7433,
+      "toxicity_mean": 0.0809,
+      "edge_at_fill_ticks": 3.3453,
+      "adverse_cost_ticks": 0.2117,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 102,
+          "actions": 107,
+          "end_position": 1,
+          "pnl_ticks": 1549
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 621,
+          "actions": 448,
+          "end_position": 53,
+          "pnl_ticks": -13804
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 819,
+          "actions": 449,
+          "end_position": 69,
+          "pnl_ticks": -24039
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 21,
+      "pnl_ticks": 12024,
+      "pnl_ccy": 120.24,
+      "realised_ccy": 119.83933,
+      "unrealised_ccy": 0.40067,
+      "end_position": 11,
+      "max_abs_position": 28,
+      "fills": 1377,
+      "buy_qty": 2760,
+      "sell_qty": 2749,
+      "kill_switch": false,
+      "events": 20483,
+      "venue_fills": 2943,
+      "throughput_eps": 341.4,
+      "decisions": 2967,
+      "decisions_p50_us": 25.41,
+      "decisions_p95_us": 38.96,
+      "decisions_p99_us": 44.69,
+      "decisions_max_us": 343.16,
+      "quotes_placed": 1972,
+      "cancels": 1060,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 972,
+      "clamp_adjusts": 53,
+      "risk_rejects": 8,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5957,
+      "sharpe_ep": 9.5289,
+      "max_drawdown_ticks": 260,
+      "profit_factor": 3.3208,
+      "toxicity_mean": 0.0751,
+      "edge_at_fill_ticks": 3.4463,
+      "adverse_cost_ticks": 0.3248,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 77,
+          "actions": 82,
+          "end_position": 87,
+          "pnl_ticks": -527
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 618,
+          "actions": 444,
+          "end_position": -14,
+          "pnl_ticks": -15530
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 841,
+          "actions": 467,
+          "end_position": -180,
+          "pnl_ticks": -21635
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 7,
+      "pnl_ticks": 11109,
+      "pnl_ccy": 111.09,
+      "realised_ccy": 110.96,
+      "unrealised_ccy": 0.13,
+      "end_position": 3,
+      "max_abs_position": 33,
+      "fills": 1732,
+      "buy_qty": 3449,
+      "sell_qty": 3446,
+      "kill_switch": false,
+      "events": 22312,
+      "venue_fills": 3429,
+      "throughput_eps": 371.9,
+      "decisions": 3086,
+      "decisions_p50_us": 26.38,
+      "decisions_p95_us": 39.42,
+      "decisions_p99_us": 45.3,
+      "decisions_max_us": 91.35,
+      "quotes_placed": 2370,
+      "cancels": 1170,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1088,
+      "clamp_adjusts": 58,
+      "risk_rejects": 86,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5308,
+      "sharpe_ep": 6.7196,
+      "max_drawdown_ticks": 460,
+      "profit_factor": 2.2913,
+      "toxicity_mean": 0.1226,
+      "edge_at_fill_ticks": 3.3124,
+      "adverse_cost_ticks": 0.7434,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 141,
+          "actions": 150,
+          "end_position": 235,
+          "pnl_ticks": -5998
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 769,
+          "actions": 566,
+          "end_position": 1,
+          "pnl_ticks": -22730
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 963,
+          "actions": 532,
+          "end_position": 6,
+          "pnl_ticks": -28842
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 13,
+      "pnl_ticks": 11694,
+      "pnl_ccy": 116.94,
+      "realised_ccy": 116.81,
+      "unrealised_ccy": 0.13,
+      "end_position": -8,
+      "max_abs_position": 30,
+      "fills": 1741,
+      "buy_qty": 3521,
+      "sell_qty": 3529,
+      "kill_switch": false,
+      "events": 22148,
+      "venue_fills": 3399,
+      "throughput_eps": 369.1,
+      "decisions": 3029,
+      "decisions_p50_us": 25.84,
+      "decisions_p95_us": 38.39,
+      "decisions_p99_us": 44.11,
+      "decisions_max_us": 329.91,
+      "quotes_placed": 2337,
+      "cancels": 1116,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1041,
+      "clamp_adjusts": 40,
+      "risk_rejects": 33,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5275,
+      "sharpe_ep": 7.9439,
+      "max_drawdown_ticks": 332,
+      "profit_factor": 2.6105,
+      "toxicity_mean": 0.0915,
+      "edge_at_fill_ticks": 3.228,
+      "adverse_cost_ticks": 0.5301,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 134,
+          "actions": 145,
+          "end_position": -45,
+          "pnl_ticks": -7319
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 748,
+          "actions": 559,
+          "end_position": 181,
+          "pnl_ticks": -5947
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 999,
+          "actions": 525,
+          "end_position": 246,
+          "pnl_ticks": -7935
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 21,
+      "pnl_ticks": 12770,
+      "pnl_ccy": 127.7,
+      "realised_ccy": 128.0575,
+      "unrealised_ccy": -0.3575,
+      "end_position": -8,
+      "max_abs_position": 28,
+      "fills": 1782,
+      "buy_qty": 3613,
+      "sell_qty": 3621,
+      "kill_switch": false,
+      "events": 22484,
+      "venue_fills": 3427,
+      "throughput_eps": 374.7,
+      "decisions": 3098,
+      "decisions_p50_us": 26.26,
+      "decisions_p95_us": 39.23,
+      "decisions_p99_us": 45.9,
+      "decisions_max_us": 5283.44,
+      "quotes_placed": 2423,
+      "cancels": 1198,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1098,
+      "clamp_adjusts": 70,
+      "risk_rejects": 57,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5391,
+      "sharpe_ep": 9.0175,
+      "max_drawdown_ticks": 307,
+      "profit_factor": 2.8222,
+      "toxicity_mean": 0.0798,
+      "edge_at_fill_ticks": 3.3469,
+      "adverse_cost_ticks": 0.4917,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 138,
+          "actions": 138,
+          "end_position": 79,
+          "pnl_ticks": 294
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 775,
+          "actions": 574,
+          "end_position": 210,
+          "pnl_ticks": -22013
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 965,
+          "actions": 550,
+          "end_position": 147,
+          "pnl_ticks": -30697
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 7,
+      "pnl_ticks": 9835,
+      "pnl_ccy": 98.35,
+      "realised_ccy": 98.690625,
+      "unrealised_ccy": -0.340625,
+      "end_position": -3,
+      "max_abs_position": 31,
+      "fills": 1518,
+      "buy_qty": 3037,
+      "sell_qty": 3040,
+      "kill_switch": false,
+      "events": 20632,
+      "venue_fills": 3009,
+      "throughput_eps": 343.9,
+      "decisions": 3036,
+      "decisions_p50_us": 25.21,
+      "decisions_p95_us": 38.56,
+      "decisions_p99_us": 44.18,
+      "decisions_max_us": 51.06,
+      "quotes_placed": 2042,
+      "cancels": 1018,
+      "pulls": 0,
+      "ttl_refreshes": 4,
+      "requotes": 951,
+      "clamp_adjusts": 52,
+      "risk_rejects": 46,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5807,
+      "sharpe_ep": 7.0142,
+      "max_drawdown_ticks": 461,
+      "profit_factor": 2.4765,
+      "toxicity_mean": 0.0742,
+      "edge_at_fill_ticks": 3.3284,
+      "adverse_cost_ticks": 0.6899,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 120,
+          "actions": 127,
+          "end_position": -18,
+          "pnl_ticks": 660
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 652,
+          "actions": 486,
+          "end_position": 41,
+          "pnl_ticks": -17129
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 841,
+          "actions": 451,
+          "end_position": 64,
+          "pnl_ticks": -24274
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 13,
+      "pnl_ticks": 11219,
+      "pnl_ccy": 112.19,
+      "realised_ccy": 110.989126,
+      "unrealised_ccy": 1.200874,
+      "end_position": -14,
+      "max_abs_position": 32,
+      "fills": 1609,
+      "buy_qty": 3288,
+      "sell_qty": 3302,
+      "kill_switch": false,
+      "events": 21844,
+      "venue_fills": 3346,
+      "throughput_eps": 364.1,
+      "decisions": 3006,
+      "decisions_p50_us": 25.76,
+      "decisions_p95_us": 38.69,
+      "decisions_p99_us": 43.54,
+      "decisions_max_us": 279.09,
+      "quotes_placed": 2275,
+      "cancels": 1168,
+      "pulls": 0,
+      "ttl_refreshes": 4,
+      "requotes": 1089,
+      "clamp_adjusts": 62,
+      "risk_rejects": 84,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5491,
+      "sharpe_ep": 7.1158,
+      "max_drawdown_ticks": 409,
+      "profit_factor": 2.3992,
+      "toxicity_mean": 0.0733,
+      "edge_at_fill_ticks": 3.3215,
+      "adverse_cost_ticks": 0.41,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 133,
+          "actions": 140,
+          "end_position": 18,
+          "pnl_ticks": 1880
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 714,
+          "actions": 532,
+          "end_position": 251,
+          "pnl_ticks": -11482
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 1016,
+          "actions": 527,
+          "end_position": 49,
+          "pnl_ticks": -32588
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 21,
+      "pnl_ticks": 11633,
+      "pnl_ccy": 116.33,
+      "realised_ccy": 116.271429,
+      "unrealised_ccy": 0.058571,
+      "end_position": 1,
+      "max_abs_position": 34,
+      "fills": 1535,
+      "buy_qty": 3067,
+      "sell_qty": 3066,
+      "kill_switch": false,
+      "events": 21300,
+      "venue_fills": 3183,
+      "throughput_eps": 355.0,
+      "decisions": 2999,
+      "decisions_p50_us": 25.6,
+      "decisions_p95_us": 38.97,
+      "decisions_p99_us": 44.34,
+      "decisions_max_us": 2188.21,
+      "quotes_placed": 2138,
+      "cancels": 1085,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 990,
+      "clamp_adjusts": 54,
+      "risk_rejects": 12,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5441,
+      "sharpe_ep": 7.8968,
+      "max_drawdown_ticks": 376,
+      "profit_factor": 2.716,
+      "toxicity_mean": 0.0872,
+      "edge_at_fill_ticks": 3.213,
+      "adverse_cost_ticks": 0.1654,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 107,
+          "actions": 110,
+          "end_position": 79,
+          "pnl_ticks": 2111
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 683,
+          "actions": 497,
+          "end_position": 35,
+          "pnl_ticks": -12085
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 920,
+          "actions": 500,
+          "end_position": 89,
+          "pnl_ticks": -21279
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "in-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 101,
+      "pnl_ticks": 6458,
+      "pnl_ccy": 64.58,
+      "realised_ccy": 64.370909,
+      "unrealised_ccy": 0.209091,
+      "end_position": -5,
+      "max_abs_position": 34,
+      "fills": 465,
+      "buy_qty": 954,
+      "sell_qty": 959,
+      "kill_switch": false,
+      "events": 13780,
+      "venue_fills": 1427,
+      "throughput_eps": 229.7,
+      "decisions": 2779,
+      "decisions_p50_us": 24.14,
+      "decisions_p95_us": 38.09,
+      "decisions_p99_us": 42.1,
+      "decisions_max_us": 218.39,
+      "quotes_placed": 1214,
+      "cancels": 888,
+      "pulls": 0,
+      "ttl_refreshes": 9,
+      "requotes": 846,
+      "clamp_adjusts": 4,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8586,
+      "sharpe_ep": 4.9524,
+      "max_drawdown_ticks": 435,
+      "profit_factor": 2.1133,
+      "toxicity_mean": 0.0824,
+      "edge_at_fill_ticks": 5.1572,
+      "adverse_cost_ticks": 0.5382,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 19,
+          "actions": 21,
+          "end_position": 9,
+          "pnl_ticks": 128
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 447,
+          "actions": 268,
+          "end_position": -74,
+          "pnl_ticks": -13688
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 506,
+          "actions": 240,
+          "end_position": 5,
+          "pnl_ticks": -15789
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 202,
+      "pnl_ticks": 6763,
+      "pnl_ccy": 67.63,
+      "realised_ccy": 67.251176,
+      "unrealised_ccy": 0.378824,
+      "end_position": 14,
+      "max_abs_position": 29,
+      "fills": 552,
+      "buy_qty": 1154,
+      "sell_qty": 1140,
+      "kill_switch": false,
+      "events": 14123,
+      "venue_fills": 1530,
+      "throughput_eps": 235.4,
+      "decisions": 2792,
+      "decisions_p50_us": 24.29,
+      "decisions_p95_us": 38.11,
+      "decisions_p99_us": 43.83,
+      "decisions_max_us": 432.58,
+      "quotes_placed": 1309,
+      "cancels": 928,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 894,
+      "clamp_adjusts": 6,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.807,
+      "sharpe_ep": 6.837,
+      "max_drawdown_ticks": 255,
+      "profit_factor": 2.6654,
+      "toxicity_mean": 0.0494,
+      "edge_at_fill_ticks": 4.5791,
+      "adverse_cost_ticks": 0.5252,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 24,
+          "actions": 24,
+          "end_position": 12,
+          "pnl_ticks": 105
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 480,
+          "actions": 290,
+          "end_position": -38,
+          "pnl_ticks": -14955
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 603,
+          "actions": 286,
+          "end_position": -5,
+          "pnl_ticks": -18581
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 101,
+      "pnl_ticks": 15219,
+      "pnl_ccy": 152.19,
+      "realised_ccy": 151.848956,
+      "unrealised_ccy": 0.341044,
+      "end_position": -5,
+      "max_abs_position": 30,
+      "fills": 967,
+      "buy_qty": 1886,
+      "sell_qty": 1891,
+      "kill_switch": false,
+      "events": 19420,
+      "venue_fills": 2655,
+      "throughput_eps": 323.7,
+      "decisions": 2948,
+      "decisions_p50_us": 24.72,
+      "decisions_p95_us": 39.01,
+      "decisions_p99_us": 44.34,
+      "decisions_max_us": 230.19,
+      "quotes_placed": 1746,
+      "cancels": 1156,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 1057,
+      "clamp_adjusts": 5,
+      "risk_rejects": 12,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6273,
+      "sharpe_ep": 9.5029,
+      "max_drawdown_ticks": 435,
+      "profit_factor": 3.6011,
+      "toxicity_mean": 0.0675,
+      "edge_at_fill_ticks": 5.7994,
+      "adverse_cost_ticks": 0.6662,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 25,
+          "actions": 27,
+          "end_position": 1,
+          "pnl_ticks": 92
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 612,
+          "actions": 417,
+          "end_position": -185,
+          "pnl_ticks": -17136
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 749,
+          "actions": 396,
+          "end_position": -39,
+          "pnl_ticks": -24619
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 202,
+      "pnl_ticks": 15761,
+      "pnl_ccy": 157.61,
+      "realised_ccy": 157.303077,
+      "unrealised_ccy": 0.306923,
+      "end_position": -7,
+      "max_abs_position": 29,
+      "fills": 893,
+      "buy_qty": 1738,
+      "sell_qty": 1745,
+      "kill_switch": false,
+      "events": 19257,
+      "venue_fills": 2602,
+      "throughput_eps": 320.9,
+      "decisions": 2916,
+      "decisions_p50_us": 24.27,
+      "decisions_p95_us": 38.13,
+      "decisions_p99_us": 41.95,
+      "decisions_max_us": 85.27,
+      "quotes_placed": 1568,
+      "cancels": 1016,
+      "pulls": 0,
+      "ttl_refreshes": 5,
+      "requotes": 892,
+      "clamp_adjusts": 3,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6273,
+      "sharpe_ep": 9.0346,
+      "max_drawdown_ticks": 272,
+      "profit_factor": 3.6264,
+      "toxicity_mean": 0.0732,
+      "edge_at_fill_ticks": 6.269,
+      "adverse_cost_ticks": 0.6856,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 27,
+          "actions": 27,
+          "end_position": 13,
+          "pnl_ticks": -21
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 529,
+          "actions": 389,
+          "end_position": -75,
+          "pnl_ticks": -20216
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 648,
+          "actions": 356,
+          "end_position": -62,
+          "pnl_ticks": -21531
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 101,
+      "pnl_ticks": 19996,
+      "pnl_ccy": 199.96,
+      "realised_ccy": 199.691591,
+      "unrealised_ccy": 0.268409,
+      "end_position": 9,
+      "max_abs_position": 30,
+      "fills": 1149,
+      "buy_qty": 2337,
+      "sell_qty": 2328,
+      "kill_switch": false,
+      "events": 21186,
+      "venue_fills": 3072,
+      "throughput_eps": 353.1,
+      "decisions": 2983,
+      "decisions_p50_us": 24.48,
+      "decisions_p95_us": 38.8,
+      "decisions_p99_us": 43.38,
+      "decisions_max_us": 3184.06,
+      "quotes_placed": 1996,
+      "cancels": 1258,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1122,
+      "clamp_adjusts": 4,
+      "risk_rejects": 4,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5774,
+      "sharpe_ep": 11.997,
+      "max_drawdown_ticks": 435,
+      "profit_factor": 4.1579,
+      "toxicity_mean": 0.0531,
+      "edge_at_fill_ticks": 6.3175,
+      "adverse_cost_ticks": 0.8663,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 32,
+          "actions": 35,
+          "end_position": 33,
+          "pnl_ticks": 2617
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 727,
+          "actions": 534,
+          "end_position": 228,
+          "pnl_ticks": -8028
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 878,
+          "actions": 479,
+          "end_position": 245,
+          "pnl_ticks": -10528
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 202,
+      "pnl_ticks": 17266,
+      "pnl_ccy": 172.66,
+      "realised_ccy": 172.589226,
+      "unrealised_ccy": 0.070774,
+      "end_position": -8,
+      "max_abs_position": 29,
+      "fills": 1134,
+      "buy_qty": 2179,
+      "sell_qty": 2187,
+      "kill_switch": false,
+      "events": 21146,
+      "venue_fills": 3029,
+      "throughput_eps": 352.4,
+      "decisions": 2981,
+      "decisions_p50_us": 24.44,
+      "decisions_p95_us": 38.23,
+      "decisions_p99_us": 42.57,
+      "decisions_max_us": 50.67,
+      "quotes_placed": 1947,
+      "cancels": 1247,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1101,
+      "clamp_adjusts": 3,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5657,
+      "sharpe_ep": 9.8067,
+      "max_drawdown_ticks": 363,
+      "profit_factor": 3.4384,
+      "toxicity_mean": 0.0729,
+      "edge_at_fill_ticks": 6.4884,
+      "adverse_cost_ticks": 1.4878,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 18,
+          "actions": 18,
+          "end_position": -34,
+          "pnl_ticks": -2187
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 695,
+          "actions": 498,
+          "end_position": 74,
+          "pnl_ticks": -22247
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 848,
+          "actions": 454,
+          "end_position": 159,
+          "pnl_ticks": -13335
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 101,
+      "pnl_ticks": 18449,
+      "pnl_ccy": 184.49,
+      "realised_ccy": 184.122,
+      "unrealised_ccy": 0.368,
+      "end_position": -8,
+      "max_abs_position": 32,
+      "fills": 1101,
+      "buy_qty": 2179,
+      "sell_qty": 2187,
+      "kill_switch": false,
+      "events": 20821,
+      "venue_fills": 3029,
+      "throughput_eps": 347.0,
+      "decisions": 2956,
+      "decisions_p50_us": 24.7,
+      "decisions_p95_us": 38.94,
+      "decisions_p99_us": 45.09,
+      "decisions_max_us": 241.16,
+      "quotes_placed": 1964,
+      "cancels": 1282,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1163,
+      "clamp_adjusts": 1,
+      "risk_rejects": 4,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5691,
+      "sharpe_ep": 10.0489,
+      "max_drawdown_ticks": 456,
+      "profit_factor": 3.7844,
+      "toxicity_mean": 0.0662,
+      "edge_at_fill_ticks": 6.012,
+      "adverse_cost_ticks": 0.6774,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 25,
+          "actions": 28,
+          "end_position": 21,
+          "pnl_ticks": 1183
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 709,
+          "actions": 490,
+          "end_position": 36,
+          "pnl_ticks": -19482
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 851,
+          "actions": 448,
+          "end_position": 96,
+          "pnl_ticks": -29138
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 202,
+      "pnl_ticks": 17569,
+      "pnl_ccy": 175.69,
+      "realised_ccy": 175.51,
+      "unrealised_ccy": 0.18,
+      "end_position": -6,
+      "max_abs_position": 29,
+      "fills": 1094,
+      "buy_qty": 2093,
+      "sell_qty": 2099,
+      "kill_switch": false,
+      "events": 20529,
+      "venue_fills": 2887,
+      "throughput_eps": 342.1,
+      "decisions": 2973,
+      "decisions_p50_us": 24.94,
+      "decisions_p95_us": 39.09,
+      "decisions_p99_us": 44.57,
+      "decisions_max_us": 190.17,
+      "quotes_placed": 1875,
+      "cancels": 1218,
+      "pulls": 0,
+      "ttl_refreshes": 2,
+      "requotes": 1099,
+      "clamp_adjusts": 1,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6223,
+      "sharpe_ep": 12.6961,
+      "max_drawdown_ticks": 265,
+      "profit_factor": 5.0103,
+      "toxicity_mean": 0.0814,
+      "edge_at_fill_ticks": 6.3362,
+      "adverse_cost_ticks": 1.0445,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 19,
+          "actions": 19,
+          "end_position": -35,
+          "pnl_ticks": -1431
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 664,
+          "actions": 488,
+          "end_position": 90,
+          "pnl_ticks": -24305
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 741,
+          "actions": 392,
+          "end_position": 103,
+          "pnl_ticks": -22213
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Full",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 101,
+      "pnl_ticks": 6286,
+      "pnl_ccy": 62.86,
+      "realised_ccy": 62.54,
+      "unrealised_ccy": 0.32,
+      "end_position": 14,
+      "max_abs_position": 30,
+      "fills": 559,
+      "buy_qty": 1153,
+      "sell_qty": 1139,
+      "kill_switch": false,
+      "events": 13844,
+      "venue_fills": 1452,
+      "throughput_eps": 230.7,
+      "decisions": 2806,
+      "decisions_p50_us": 24.49,
+      "decisions_p95_us": 38.37,
+      "decisions_p99_us": 43.87,
+      "decisions_max_us": 220.94,
+      "quotes_placed": 1269,
+      "cancels": 877,
+      "pulls": 0,
+      "ttl_refreshes": 4,
+      "requotes": 851,
+      "clamp_adjusts": 5,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8336,
+      "sharpe_ep": 5.2695,
+      "max_drawdown_ticks": 435,
+      "profit_factor": 2.2607,
+      "toxicity_mean": 0.0418,
+      "edge_at_fill_ticks": 4.3056,
+      "adverse_cost_ticks": 0.6712,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 28,
+          "actions": 30,
+          "end_position": 41,
+          "pnl_ticks": 263
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 435,
+          "actions": 259,
+          "end_position": 3,
+          "pnl_ticks": -12921
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 573,
+          "actions": 275,
+          "end_position": 42,
+          "pnl_ticks": -17149
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 202,
+      "pnl_ticks": 6760,
+      "pnl_ccy": 67.6,
+      "realised_ccy": 66.9552,
+      "unrealised_ccy": 0.6448,
+      "end_position": 14,
+      "max_abs_position": 29,
+      "fills": 610,
+      "buy_qty": 1289,
+      "sell_qty": 1275,
+      "kill_switch": false,
+      "events": 14237,
+      "venue_fills": 1572,
+      "throughput_eps": 237.3,
+      "decisions": 2806,
+      "decisions_p50_us": 24.53,
+      "decisions_p95_us": 38.73,
+      "decisions_p99_us": 44.26,
+      "decisions_max_us": 180.32,
+      "quotes_placed": 1363,
+      "cancels": 939,
+      "pulls": 0,
+      "ttl_refreshes": 5,
+      "requotes": 916,
+      "clamp_adjusts": 16,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8386,
+      "sharpe_ep": 6.4175,
+      "max_drawdown_ticks": 206,
+      "profit_factor": 2.5692,
+      "toxicity_mean": 0.0509,
+      "edge_at_fill_ticks": 4.117,
+      "adverse_cost_ticks": 0.3094,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 49,
+          "actions": 52,
+          "end_position": 25,
+          "pnl_ticks": 521
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 479,
+          "actions": 293,
+          "end_position": 93,
+          "pnl_ticks": -14016
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 614,
+          "actions": 288,
+          "end_position": -30,
+          "pnl_ticks": -18735
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 101,
+      "pnl_ticks": 14259,
+      "pnl_ccy": 142.59,
+      "realised_ccy": 143.046957,
+      "unrealised_ccy": -0.456957,
+      "end_position": 23,
+      "max_abs_position": 30,
+      "fills": 1104,
+      "buy_qty": 2209,
+      "sell_qty": 2186,
+      "kill_switch": false,
+      "events": 19875,
+      "venue_fills": 2789,
+      "throughput_eps": 331.2,
+      "decisions": 2929,
+      "decisions_p50_us": 24.81,
+      "decisions_p95_us": 39.05,
+      "decisions_p99_us": 43.46,
+      "decisions_max_us": 2570.98,
+      "quotes_placed": 1805,
+      "cancels": 1131,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1037,
+      "clamp_adjusts": 10,
+      "risk_rejects": 2,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6306,
+      "sharpe_ep": 8.7665,
+      "max_drawdown_ticks": 435,
+      "profit_factor": 3.2965,
+      "toxicity_mean": 0.0498,
+      "edge_at_fill_ticks": 4.841,
+      "adverse_cost_ticks": 0.5404,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 48,
+          "actions": 53,
+          "end_position": 30,
+          "pnl_ticks": -1441
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 638,
+          "actions": 440,
+          "end_position": -17,
+          "pnl_ticks": -16523
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 774,
+          "actions": 405,
+          "end_position": -10,
+          "pnl_ticks": -25812
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 202,
+      "pnl_ticks": 16539,
+      "pnl_ccy": 165.39,
+      "realised_ccy": 165.185,
+      "unrealised_ccy": 0.205,
+      "end_position": -2,
+      "max_abs_position": 29,
+      "fills": 1066,
+      "buy_qty": 2180,
+      "sell_qty": 2182,
+      "kill_switch": false,
+      "events": 20022,
+      "venue_fills": 2824,
+      "throughput_eps": 333.7,
+      "decisions": 2936,
+      "decisions_p50_us": 24.43,
+      "decisions_p95_us": 38.51,
+      "decisions_p99_us": 42.23,
+      "decisions_max_us": 158.82,
+      "quotes_placed": 1816,
+      "cancels": 1141,
+      "pulls": 0,
+      "ttl_refreshes": 5,
+      "requotes": 1023,
+      "clamp_adjusts": 10,
+      "risk_rejects": 4,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5957,
+      "sharpe_ep": 10.28,
+      "max_drawdown_ticks": 544,
+      "profit_factor": 4.204,
+      "toxicity_mean": 0.0449,
+      "edge_at_fill_ticks": 5.3178,
+      "adverse_cost_ticks": 0.5562,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 40,
+          "actions": 42,
+          "end_position": 44,
+          "pnl_ticks": 527
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 643,
+          "actions": 442,
+          "end_position": 7,
+          "pnl_ticks": -19839
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 799,
+          "actions": 426,
+          "end_position": -121,
+          "pnl_ticks": -28944
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 101,
+      "pnl_ticks": 17328,
+      "pnl_ccy": 173.28,
+      "realised_ccy": 173.73,
+      "unrealised_ccy": -0.45,
+      "end_position": 15,
+      "max_abs_position": 33,
+      "fills": 1351,
+      "buy_qty": 2709,
+      "sell_qty": 2694,
+      "kill_switch": false,
+      "events": 21044,
+      "venue_fills": 3119,
+      "throughput_eps": 350.7,
+      "decisions": 2997,
+      "decisions_p50_us": 25.0,
+      "decisions_p95_us": 38.94,
+      "decisions_p99_us": 44.41,
+      "decisions_max_us": 3300.35,
+      "quotes_placed": 2066,
+      "cancels": 1209,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1090,
+      "clamp_adjusts": 4,
+      "risk_rejects": 10,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5225,
+      "sharpe_ep": 10.4071,
+      "max_drawdown_ticks": 435,
+      "profit_factor": 3.5901,
+      "toxicity_mean": 0.0602,
+      "edge_at_fill_ticks": 5.3009,
+      "adverse_cost_ticks": 1.3014,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 46,
+          "actions": 52,
+          "end_position": 58,
+          "pnl_ticks": 8146
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 758,
+          "actions": 547,
+          "end_position": 148,
+          "pnl_ticks": -5942
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 914,
+          "actions": 494,
+          "end_position": 314,
+          "pnl_ticks": -10684
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 202,
+      "pnl_ticks": 17680,
+      "pnl_ccy": 176.8,
+      "realised_ccy": 176.6,
+      "unrealised_ccy": 0.2,
+      "end_position": 5,
+      "max_abs_position": 30,
+      "fills": 1374,
+      "buy_qty": 2701,
+      "sell_qty": 2696,
+      "kill_switch": false,
+      "events": 21427,
+      "venue_fills": 3174,
+      "throughput_eps": 357.1,
+      "decisions": 2979,
+      "decisions_p50_us": 24.94,
+      "decisions_p95_us": 39.05,
+      "decisions_p99_us": 44.1,
+      "decisions_max_us": 204.41,
+      "quotes_placed": 2061,
+      "cancels": 1196,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1077,
+      "clamp_adjusts": 10,
+      "risk_rejects": 23,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5175,
+      "sharpe_ep": 10.7626,
+      "max_drawdown_ticks": 416,
+      "profit_factor": 3.6455,
+      "toxicity_mean": 0.0627,
+      "edge_at_fill_ticks": 5.3039,
+      "adverse_cost_ticks": 0.8322,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 46,
+          "actions": 48,
+          "end_position": -6,
+          "pnl_ticks": -1133
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 742,
+          "actions": 538,
+          "end_position": 48,
+          "pnl_ticks": -22681
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 868,
+          "actions": 476,
+          "end_position": -44,
+          "pnl_ticks": -32344
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 101,
+      "pnl_ticks": 16991,
+      "pnl_ccy": 169.91,
+      "realised_ccy": 169.66,
+      "unrealised_ccy": 0.25,
+      "end_position": 7,
+      "max_abs_position": 30,
+      "fills": 1257,
+      "buy_qty": 2486,
+      "sell_qty": 2479,
+      "kill_switch": false,
+      "events": 20534,
+      "venue_fills": 2970,
+      "throughput_eps": 342.2,
+      "decisions": 2971,
+      "decisions_p50_us": 24.73,
+      "decisions_p95_us": 39.14,
+      "decisions_p99_us": 45.34,
+      "decisions_max_us": 3751.01,
+      "quotes_placed": 1935,
+      "cancels": 1138,
+      "pulls": 0,
+      "ttl_refreshes": 4,
+      "requotes": 1022,
+      "clamp_adjusts": 7,
+      "risk_rejects": 18,
+      "exchange_rejects": {},
+      "quote_uptime": 0.584,
+      "sharpe_ep": 10.337,
+      "max_drawdown_ticks": 435,
+      "profit_factor": 3.7173,
+      "toxicity_mean": 0.0785,
+      "edge_at_fill_ticks": 5.352,
+      "adverse_cost_ticks": 0.992,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 50,
+          "actions": 53,
+          "end_position": 18,
+          "pnl_ticks": 1580
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 667,
+          "actions": 485,
+          "end_position": -51,
+          "pnl_ticks": -26570
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 806,
+          "actions": 433,
+          "end_position": 192,
+          "pnl_ticks": -21091
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 202,
+      "pnl_ticks": 15610,
+      "pnl_ccy": 156.1,
+      "realised_ccy": 157.131429,
+      "unrealised_ccy": -1.031429,
+      "end_position": -19,
+      "max_abs_position": 29,
+      "fills": 1232,
+      "buy_qty": 2462,
+      "sell_qty": 2481,
+      "kill_switch": false,
+      "events": 20730,
+      "venue_fills": 3002,
+      "throughput_eps": 345.5,
+      "decisions": 2995,
+      "decisions_p50_us": 24.86,
+      "decisions_p95_us": 38.89,
+      "decisions_p99_us": 45.4,
+      "decisions_max_us": 62.32,
+      "quotes_placed": 1967,
+      "cancels": 1186,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1078,
+      "clamp_adjusts": 11,
+      "risk_rejects": 6,
+      "exchange_rejects": {},
+      "quote_uptime": 0.574,
+      "sharpe_ep": 10.4546,
+      "max_drawdown_ticks": 281,
+      "profit_factor": 3.7002,
+      "toxicity_mean": 0.0536,
+      "edge_at_fill_ticks": 5.196,
+      "adverse_cost_ticks": 0.9706,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 54,
+          "actions": 58,
+          "end_position": 14,
+          "pnl_ticks": -1690
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 667,
+          "actions": 491,
+          "end_position": 38,
+          "pnl_ticks": -19475
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 870,
+          "actions": 458,
+          "end_position": -116,
+          "pnl_ticks": -35362
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoToxicity",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 101,
+      "pnl_ticks": 7169,
+      "pnl_ccy": 71.69,
+      "realised_ccy": 71.59,
+      "unrealised_ccy": 0.1,
+      "end_position": -4,
+      "max_abs_position": 28,
+      "fills": 595,
+      "buy_qty": 1241,
+      "sell_qty": 1245,
+      "kill_switch": false,
+      "events": 14264,
+      "venue_fills": 1621,
+      "throughput_eps": 237.7,
+      "decisions": 2779,
+      "decisions_p50_us": 24.69,
+      "decisions_p95_us": 38.83,
+      "decisions_p99_us": 44.01,
+      "decisions_max_us": 116.72,
+      "quotes_placed": 1333,
+      "cancels": 912,
+      "pulls": 0,
+      "ttl_refreshes": 8,
+      "requotes": 876,
+      "clamp_adjusts": 15,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.817,
+      "sharpe_ep": 6.7798,
+      "max_drawdown_ticks": 299,
+      "profit_factor": 2.5497,
+      "toxicity_mean": 0.0756,
+      "edge_at_fill_ticks": 4.2049,
+      "adverse_cost_ticks": 0.0076,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 43,
+          "actions": 43,
+          "end_position": -12,
+          "pnl_ticks": 301
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 499,
+          "actions": 297,
+          "end_position": 79,
+          "pnl_ticks": -14973
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 648,
+          "actions": 310,
+          "end_position": 116,
+          "pnl_ticks": -18923
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 202,
+      "pnl_ticks": 7287,
+      "pnl_ccy": 72.87,
+      "realised_ccy": 73.060625,
+      "unrealised_ccy": -0.190625,
+      "end_position": -5,
+      "max_abs_position": 29,
+      "fills": 633,
+      "buy_qty": 1294,
+      "sell_qty": 1299,
+      "kill_switch": false,
+      "events": 14251,
+      "venue_fills": 1626,
+      "throughput_eps": 237.5,
+      "decisions": 2795,
+      "decisions_p50_us": 24.48,
+      "decisions_p95_us": 38.51,
+      "decisions_p99_us": 43.11,
+      "decisions_max_us": 106.73,
+      "quotes_placed": 1388,
+      "cancels": 955,
+      "pulls": 0,
+      "ttl_refreshes": 5,
+      "requotes": 917,
+      "clamp_adjusts": 17,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8186,
+      "sharpe_ep": 6.6628,
+      "max_drawdown_ticks": 269,
+      "profit_factor": 2.505,
+      "toxicity_mean": 0.0695,
+      "edge_at_fill_ticks": 4.1979,
+      "adverse_cost_ticks": 0.1917,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 42,
+          "actions": 43,
+          "end_position": 24,
+          "pnl_ticks": 606
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 495,
+          "actions": 306,
+          "end_position": -33,
+          "pnl_ticks": -15752
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 678,
+          "actions": 318,
+          "end_position": -61,
+          "pnl_ticks": -20645
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 101,
+      "pnl_ticks": 16941,
+      "pnl_ccy": 169.41,
+      "realised_ccy": 169.192857,
+      "unrealised_ccy": 0.217143,
+      "end_position": 14,
+      "max_abs_position": 26,
+      "fills": 996,
+      "buy_qty": 2014,
+      "sell_qty": 2000,
+      "kill_switch": false,
+      "events": 19510,
+      "venue_fills": 2677,
+      "throughput_eps": 325.2,
+      "decisions": 2924,
+      "decisions_p50_us": 24.43,
+      "decisions_p95_us": 38.87,
+      "decisions_p99_us": 43.86,
+      "decisions_max_us": 112.81,
+      "quotes_placed": 1765,
+      "cancels": 1118,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 989,
+      "clamp_adjusts": 14,
+      "risk_rejects": 10,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5757,
+      "sharpe_ep": 10.4381,
+      "max_drawdown_ticks": 297,
+      "profit_factor": 3.969,
+      "toxicity_mean": 0.078,
+      "edge_at_fill_ticks": 5.3638,
+      "adverse_cost_ticks": 0.3395,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 43,
+          "actions": 43,
+          "end_position": -59,
+          "pnl_ticks": 565
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 609,
+          "actions": 434,
+          "end_position": -53,
+          "pnl_ticks": -18990
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 769,
+          "actions": 411,
+          "end_position": -86,
+          "pnl_ticks": -21987
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 202,
+      "pnl_ticks": 14501,
+      "pnl_ccy": 145.01,
+      "realised_ccy": 144.49,
+      "unrealised_ccy": 0.52,
+      "end_position": -11,
+      "max_abs_position": 28,
+      "fills": 874,
+      "buy_qty": 1721,
+      "sell_qty": 1732,
+      "kill_switch": false,
+      "events": 19118,
+      "venue_fills": 2549,
+      "throughput_eps": 318.6,
+      "decisions": 2901,
+      "decisions_p50_us": 24.2,
+      "decisions_p95_us": 38.48,
+      "decisions_p99_us": 44.72,
+      "decisions_max_us": 98.94,
+      "quotes_placed": 1577,
+      "cancels": 1010,
+      "pulls": 0,
+      "ttl_refreshes": 2,
+      "requotes": 891,
+      "clamp_adjusts": 8,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.6373,
+      "sharpe_ep": 8.4303,
+      "max_drawdown_ticks": 413,
+      "profit_factor": 3.1231,
+      "toxicity_mean": 0.0859,
+      "edge_at_fill_ticks": 5.923,
+      "adverse_cost_ticks": 1.3216,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 21,
+          "actions": 22,
+          "end_position": -6,
+          "pnl_ticks": 54
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 533,
+          "actions": 378,
+          "end_position": 95,
+          "pnl_ticks": -15521
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 678,
+          "actions": 366,
+          "end_position": -60,
+          "pnl_ticks": -26375
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 101,
+      "pnl_ticks": 18790,
+      "pnl_ccy": 187.9,
+      "realised_ccy": 187.309368,
+      "unrealised_ccy": 0.590632,
+      "end_position": -10,
+      "max_abs_position": 30,
+      "fills": 1158,
+      "buy_qty": 2277,
+      "sell_qty": 2287,
+      "kill_switch": false,
+      "events": 21409,
+      "venue_fills": 3107,
+      "throughput_eps": 356.8,
+      "decisions": 2957,
+      "decisions_p50_us": 25.04,
+      "decisions_p95_us": 39.43,
+      "decisions_p99_us": 44.81,
+      "decisions_max_us": 216.87,
+      "quotes_placed": 2022,
+      "cancels": 1285,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1159,
+      "clamp_adjusts": 6,
+      "risk_rejects": 6,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5308,
+      "sharpe_ep": 12.2229,
+      "max_drawdown_ticks": 340,
+      "profit_factor": 4.7334,
+      "toxicity_mean": 0.0897,
+      "edge_at_fill_ticks": 6.204,
+      "adverse_cost_ticks": 1.1709,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 31,
+          "actions": 31,
+          "end_position": 10,
+          "pnl_ticks": 1952
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 696,
+          "actions": 520,
+          "end_position": 48,
+          "pnl_ticks": -20404
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 843,
+          "actions": 460,
+          "end_position": 191,
+          "pnl_ticks": -19331
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 202,
+      "pnl_ticks": 17944,
+      "pnl_ccy": 179.44,
+      "realised_ccy": 179.09,
+      "unrealised_ccy": 0.35,
+      "end_position": -9,
+      "max_abs_position": 31,
+      "fills": 1156,
+      "buy_qty": 2181,
+      "sell_qty": 2190,
+      "kill_switch": false,
+      "events": 21591,
+      "venue_fills": 3132,
+      "throughput_eps": 359.9,
+      "decisions": 3003,
+      "decisions_p50_us": 24.57,
+      "decisions_p95_us": 38.92,
+      "decisions_p99_us": 44.52,
+      "decisions_max_us": 168.26,
+      "quotes_placed": 2020,
+      "cancels": 1315,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1175,
+      "clamp_adjusts": 6,
+      "risk_rejects": 8,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5724,
+      "sharpe_ep": 8.7049,
+      "max_drawdown_ticks": 494,
+      "profit_factor": 2.9769,
+      "toxicity_mean": 0.088,
+      "edge_at_fill_ticks": 6.3614,
+      "adverse_cost_ticks": 1.4749,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 23,
+          "actions": 25,
+          "end_position": 58,
+          "pnl_ticks": 5680
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 707,
+          "actions": 527,
+          "end_position": 144,
+          "pnl_ticks": -14799
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 872,
+          "actions": 458,
+          "end_position": 32,
+          "pnl_ticks": -33470
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 101,
+      "pnl_ticks": 16644,
+      "pnl_ccy": 166.44,
+      "realised_ccy": 166.257499,
+      "unrealised_ccy": 0.182501,
+      "end_position": -1,
+      "max_abs_position": 32,
+      "fills": 1093,
+      "buy_qty": 2193,
+      "sell_qty": 2194,
+      "kill_switch": false,
+      "events": 20032,
+      "venue_fills": 2876,
+      "throughput_eps": 333.9,
+      "decisions": 2916,
+      "decisions_p50_us": 24.78,
+      "decisions_p95_us": 38.89,
+      "decisions_p99_us": 42.27,
+      "decisions_max_us": 68.74,
+      "quotes_placed": 1838,
+      "cancels": 1101,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 994,
+      "clamp_adjusts": 8,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5691,
+      "sharpe_ep": 9.8169,
+      "max_drawdown_ticks": 288,
+      "profit_factor": 3.5583,
+      "toxicity_mean": 0.0775,
+      "edge_at_fill_ticks": 5.7233,
+      "adverse_cost_ticks": 0.95,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 39,
+          "actions": 38,
+          "end_position": 22,
+          "pnl_ticks": 344
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 650,
+          "actions": 470,
+          "end_position": -65,
+          "pnl_ticks": -27700
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 812,
+          "actions": 430,
+          "end_position": 166,
+          "pnl_ticks": -19020
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 202,
+      "pnl_ticks": 17414,
+      "pnl_ccy": 174.14,
+      "realised_ccy": 173.91375,
+      "unrealised_ccy": 0.22625,
+      "end_position": -2,
+      "max_abs_position": 36,
+      "fills": 1149,
+      "buy_qty": 2210,
+      "sell_qty": 2212,
+      "kill_switch": false,
+      "events": 20815,
+      "venue_fills": 3009,
+      "throughput_eps": 346.9,
+      "decisions": 2929,
+      "decisions_p50_us": 25.25,
+      "decisions_p95_us": 39.34,
+      "decisions_p99_us": 45.23,
+      "decisions_max_us": 56.99,
+      "quotes_placed": 1987,
+      "cancels": 1267,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1139,
+      "clamp_adjusts": 5,
+      "risk_rejects": 4,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5857,
+      "sharpe_ep": 9.4327,
+      "max_drawdown_ticks": 452,
+      "profit_factor": 3.3318,
+      "toxicity_mean": 0.0743,
+      "edge_at_fill_ticks": 5.8438,
+      "adverse_cost_ticks": 0.8392,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 30,
+          "actions": 33,
+          "end_position": 25,
+          "pnl_ticks": 984
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 660,
+          "actions": 476,
+          "end_position": 76,
+          "pnl_ticks": -21266
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 888,
+          "actions": 471,
+          "end_position": -64,
+          "pnl_ticks": -37322
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-NoSkew",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 101,
+      "pnl_ticks": 7615,
+      "pnl_ccy": 76.15,
+      "realised_ccy": 76.046531,
+      "unrealised_ccy": 0.103469,
+      "end_position": 1,
+      "max_abs_position": 29,
+      "fills": 739,
+      "buy_qty": 1592,
+      "sell_qty": 1591,
+      "kill_switch": false,
+      "events": 14553,
+      "venue_fills": 1693,
+      "throughput_eps": 242.6,
+      "decisions": 2818,
+      "decisions_p50_us": 24.92,
+      "decisions_p95_us": 38.8,
+      "decisions_p99_us": 43.41,
+      "decisions_max_us": 297.86,
+      "quotes_placed": 1459,
+      "cancels": 933,
+      "pulls": 0,
+      "ttl_refreshes": 6,
+      "requotes": 912,
+      "clamp_adjusts": 49,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.807,
+      "sharpe_ep": 8.2031,
+      "max_drawdown_ticks": 312,
+      "profit_factor": 3.0459,
+      "toxicity_mean": 0.0897,
+      "edge_at_fill_ticks": 3.3999,
+      "adverse_cost_ticks": -0.0004,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 47,
+          "actions": 48,
+          "end_position": 24,
+          "pnl_ticks": 593
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 536,
+          "actions": 329,
+          "end_position": 3,
+          "pnl_ticks": -16140
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 705,
+          "actions": 355,
+          "end_position": -24,
+          "pnl_ticks": -20784
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "calm",
+      "seed": 202,
+      "pnl_ticks": 8945,
+      "pnl_ccy": 89.45,
+      "realised_ccy": 89.34,
+      "unrealised_ccy": 0.11,
+      "end_position": -11,
+      "max_abs_position": 28,
+      "fills": 834,
+      "buy_qty": 1785,
+      "sell_qty": 1796,
+      "kill_switch": false,
+      "events": 15061,
+      "venue_fills": 1829,
+      "throughput_eps": 251.0,
+      "decisions": 2851,
+      "decisions_p50_us": 25.35,
+      "decisions_p95_us": 39.13,
+      "decisions_p99_us": 45.46,
+      "decisions_max_us": 93.88,
+      "quotes_placed": 1636,
+      "cancels": 1034,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1017,
+      "clamp_adjusts": 59,
+      "risk_rejects": 0,
+      "exchange_rejects": {},
+      "quote_uptime": 0.8037,
+      "sharpe_ep": 8.0905,
+      "max_drawdown_ticks": 186,
+      "profit_factor": 2.913,
+      "toxicity_mean": 0.0898,
+      "edge_at_fill_ticks": 3.3146,
+      "adverse_cost_ticks": -0.2805,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 72,
+          "actions": 79,
+          "end_position": 25,
+          "pnl_ticks": 624
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 583,
+          "actions": 368,
+          "end_position": -12,
+          "pnl_ticks": -17508
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 752,
+          "actions": 394,
+          "end_position": 13,
+          "pnl_ticks": -22395
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 101,
+      "pnl_ticks": 11980,
+      "pnl_ccy": 119.8,
+      "realised_ccy": 119.508324,
+      "unrealised_ccy": 0.291676,
+      "end_position": 11,
+      "max_abs_position": 29,
+      "fills": 1420,
+      "buy_qty": 2870,
+      "sell_qty": 2859,
+      "kill_switch": false,
+      "events": 20662,
+      "venue_fills": 3082,
+      "throughput_eps": 344.4,
+      "decisions": 2961,
+      "decisions_p50_us": 25.74,
+      "decisions_p95_us": 39.2,
+      "decisions_p99_us": 44.46,
+      "decisions_max_us": 142.99,
+      "quotes_placed": 2071,
+      "cancels": 1133,
+      "pulls": 0,
+      "ttl_refreshes": 1,
+      "requotes": 1075,
+      "clamp_adjusts": 62,
+      "risk_rejects": 24,
+      "exchange_rejects": {},
+      "quote_uptime": 0.624,
+      "sharpe_ep": 8.4919,
+      "max_drawdown_ticks": 357,
+      "profit_factor": 3.043,
+      "toxicity_mean": 0.0781,
+      "edge_at_fill_ticks": 3.2685,
+      "adverse_cost_ticks": 0.167,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 103,
+          "actions": 106,
+          "end_position": -4,
+          "pnl_ticks": -326
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 697,
+          "actions": 475,
+          "end_position": -80,
+          "pnl_ticks": -18654
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 856,
+          "actions": 471,
+          "end_position": -205,
+          "pnl_ticks": -18123
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "stress",
+      "seed": 202,
+      "pnl_ticks": 12922,
+      "pnl_ccy": 129.22,
+      "realised_ccy": 128.813583,
+      "unrealised_ccy": 0.406417,
+      "end_position": 15,
+      "max_abs_position": 27,
+      "fills": 1476,
+      "buy_qty": 3055,
+      "sell_qty": 3040,
+      "kill_switch": false,
+      "events": 21166,
+      "venue_fills": 3122,
+      "throughput_eps": 352.8,
+      "decisions": 2990,
+      "decisions_p50_us": 25.99,
+      "decisions_p95_us": 39.95,
+      "decisions_p99_us": 45.74,
+      "decisions_max_us": 126.56,
+      "quotes_placed": 2155,
+      "cancels": 1172,
+      "pulls": 0,
+      "ttl_refreshes": 5,
+      "requotes": 1097,
+      "clamp_adjusts": 65,
+      "risk_rejects": 57,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5973,
+      "sharpe_ep": 9.6737,
+      "max_drawdown_ticks": 248,
+      "profit_factor": 3.3183,
+      "toxicity_mean": 0.0757,
+      "edge_at_fill_ticks": 3.3493,
+      "adverse_cost_ticks": 0.2671,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          15000,
+          "stress"
+        ],
+        [
+          45000,
+          "calm"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 98,
+          "actions": 111,
+          "end_position": -42,
+          "pnl_ticks": -1036
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 626,
+          "actions": 476,
+          "end_position": 63,
+          "pnl_ticks": -17238
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 852,
+          "actions": 475,
+          "end_position": -29,
+          "pnl_ticks": -24175
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 101,
+      "pnl_ticks": 12912,
+      "pnl_ccy": 129.12,
+      "realised_ccy": 129.349286,
+      "unrealised_ccy": -0.229286,
+      "end_position": 7,
+      "max_abs_position": 30,
+      "fills": 1793,
+      "buy_qty": 3667,
+      "sell_qty": 3660,
+      "kill_switch": false,
+      "events": 22548,
+      "venue_fills": 3560,
+      "throughput_eps": 375.8,
+      "decisions": 3013,
+      "decisions_p50_us": 26.61,
+      "decisions_p95_us": 39.38,
+      "decisions_p99_us": 45.07,
+      "decisions_max_us": 325.63,
+      "quotes_placed": 2404,
+      "cancels": 1154,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1062,
+      "clamp_adjusts": 71,
+      "risk_rejects": 27,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5092,
+      "sharpe_ep": 8.2595,
+      "max_drawdown_ticks": 343,
+      "profit_factor": 2.6826,
+      "toxicity_mean": 0.0968,
+      "edge_at_fill_ticks": 3.3325,
+      "adverse_cost_ticks": 0.4944,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 129,
+          "actions": 141,
+          "end_position": -44,
+          "pnl_ticks": -4158
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 785,
+          "actions": 574,
+          "end_position": 267,
+          "pnl_ticks": -10365
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 1017,
+          "actions": 567,
+          "end_position": 84,
+          "pnl_ticks": -24198
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "toxic",
+      "seed": 202,
+      "pnl_ticks": 12419,
+      "pnl_ccy": 124.19,
+      "realised_ccy": 123.84,
+      "unrealised_ccy": 0.35,
+      "end_position": -5,
+      "max_abs_position": 37,
+      "fills": 1819,
+      "buy_qty": 3653,
+      "sell_qty": 3658,
+      "kill_switch": false,
+      "events": 23083,
+      "venue_fills": 3597,
+      "throughput_eps": 384.7,
+      "decisions": 3085,
+      "decisions_p50_us": 27.26,
+      "decisions_p95_us": 39.91,
+      "decisions_p99_us": 45.01,
+      "decisions_max_us": 3853.0,
+      "quotes_placed": 2512,
+      "cancels": 1261,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1177,
+      "clamp_adjusts": 67,
+      "risk_rejects": 58,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5008,
+      "sharpe_ep": 8.7062,
+      "max_drawdown_ticks": 289,
+      "profit_factor": 2.7375,
+      "toxicity_mean": 0.0827,
+      "edge_at_fill_ticks": 3.2661,
+      "adverse_cost_ticks": 0.4945,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          10000,
+          "toxic"
+        ],
+        [
+          40000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 157,
+          "actions": 162,
+          "end_position": -93,
+          "pnl_ticks": -894
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 804,
+          "actions": 587,
+          "end_position": 146,
+          "pnl_ticks": -14396
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 987,
+          "actions": 526,
+          "end_position": 403,
+          "pnl_ticks": -10488
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 101,
+      "pnl_ticks": 11657,
+      "pnl_ccy": 116.57,
+      "realised_ccy": 117.068385,
+      "unrealised_ccy": -0.498385,
+      "end_position": 18,
+      "max_abs_position": 30,
+      "fills": 1639,
+      "buy_qty": 3314,
+      "sell_qty": 3296,
+      "kill_switch": false,
+      "events": 21406,
+      "venue_fills": 3239,
+      "throughput_eps": 356.8,
+      "decisions": 3013,
+      "decisions_p50_us": 25.86,
+      "decisions_p95_us": 39.01,
+      "decisions_p99_us": 44.33,
+      "decisions_max_us": 224.47,
+      "quotes_placed": 2168,
+      "cancels": 1075,
+      "pulls": 0,
+      "ttl_refreshes": 3,
+      "requotes": 1005,
+      "clamp_adjusts": 67,
+      "risk_rejects": 102,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5524,
+      "sharpe_ep": 8.5068,
+      "max_drawdown_ticks": 360,
+      "profit_factor": 2.7569,
+      "toxicity_mean": 0.0894,
+      "edge_at_fill_ticks": 3.2776,
+      "adverse_cost_ticks": 0.4979,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 128,
+          "actions": 129,
+          "end_position": -42,
+          "pnl_ticks": -1308
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 690,
+          "actions": 527,
+          "end_position": 84,
+          "pnl_ticks": -20064
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 921,
+          "actions": 494,
+          "end_position": -30,
+          "pnl_ticks": -29278
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "out-of-sample"
+    },
+    {
+      "scenario": "mixed",
+      "seed": 202,
+      "pnl_ticks": 11592,
+      "pnl_ccy": 115.92,
+      "realised_ccy": 115.98,
+      "unrealised_ccy": -0.06,
+      "end_position": 9,
+      "max_abs_position": 28,
+      "fills": 1669,
+      "buy_qty": 3413,
+      "sell_qty": 3404,
+      "kill_switch": false,
+      "events": 21847,
+      "venue_fills": 3350,
+      "throughput_eps": 364.1,
+      "decisions": 2996,
+      "decisions_p50_us": 26.82,
+      "decisions_p95_us": 39.34,
+      "decisions_p99_us": 45.1,
+      "decisions_max_us": 91.28,
+      "quotes_placed": 2346,
+      "cancels": 1218,
+      "pulls": 0,
+      "ttl_refreshes": 0,
+      "requotes": 1151,
+      "clamp_adjusts": 65,
+      "risk_rejects": 83,
+      "exchange_rejects": {},
+      "quote_uptime": 0.5491,
+      "sharpe_ep": 7.144,
+      "max_drawdown_ticks": 566,
+      "profit_factor": 2.4382,
+      "toxicity_mean": 0.064,
+      "edge_at_fill_ticks": 3.2745,
+      "adverse_cost_ticks": 0.5067,
+      "invariants": {
+        "zero_sum_ledger": true,
+        "inventory_cap": true,
+        "no_double_fill": true,
+        "kill_switch_armed_once": true
+      },
+      "regimes": [
+        [
+          0,
+          "calm"
+        ],
+        [
+          8000,
+          "stress"
+        ],
+        [
+          20000,
+          "calm"
+        ],
+        [
+          30000,
+          "toxic"
+        ],
+        [
+          50000,
+          "stress"
+        ]
+      ],
+      "adversaries": {
+        "informed": {
+          "name": "informed",
+          "fills_as_taker": 147,
+          "actions": 151,
+          "end_position": -83,
+          "pnl_ticks": -2121
+        },
+        "sweeper": {
+          "name": "sweeper",
+          "fills_as_taker": 729,
+          "actions": 538,
+          "end_position": 78,
+          "pnl_ticks": -16439
+        },
+        "larb": {
+          "name": "latency_arb",
+          "fills_as_taker": 936,
+          "actions": 528,
+          "end_position": 145,
+          "pnl_ticks": -23635
+        }
+      },
+      "zero_sum": true,
+      "variant": "MM-Static",
+      "split": "out-of-sample"
+    }
+  ]
+}
