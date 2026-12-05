@@ -1,7 +1,7 @@
 # Benchmark Report - Adversarial Market-Making Agent
 
-- generated: `2026-12-05 23:08:50`  
-- wall time: **31.8s** (budget 180s)  
+- generated: `2026-12-05 23:38:25`  
+- wall time: **31.5s** (budget 180s)  
 - episodes: **80** (48 in-sample / 32 out-of-sample)  
 - environment: CPython 3.12.3 on Linux-6.8.0-111-generic-x86_64-with-glibc2.39  
 - invariants: **ALL PASSED**
@@ -11,10 +11,10 @@
 ```
 #  participant           mean PnL   Sharpe  adv.cost   maxDD  uptime  kill%   p99 us
 ------------------------------------------------------------------------------------
-1  MM-Full               146.5470    9.643     0.924   333.6   65.2%     0%     44.1
-2  MM-NoSkew             144.9375    9.092     0.778   375.9   63.7%     0%     45.8
-3  MM-NoToxicity         137.3015    9.486     0.803   324.2   63.7%     0%     45.0
-4  MM-Static             106.8035    8.127     0.281   326.1   62.0%     0%     44.7
+1  MM-Full               146.5470    9.643     0.924   333.6   65.2%     0%     44.8
+2  MM-NoSkew             144.9375    9.092     0.778   375.9   63.7%     0%     44.5
+3  MM-NoToxicity         137.3015    9.486     0.803   324.2   63.7%     0%     44.9
+4  MM-Static             106.8035    8.127     0.281   326.1   62.0%     0%     45.2
 ```
 
 ## In-sample breakdown

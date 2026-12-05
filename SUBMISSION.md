@@ -1,9 +1,9 @@
 # Submission — Problem 3: Adversarial Market-Making Agent
 
-**Candidate Name:** `[FULL NAME]`
-**Institution & Roll Identifier:** `[COLLEGE | ROLL NUMBER]`
-**GitHub Repository Link:** `[REPO URL]`
-**Target Commit Hash:** `[SHA]`
+**Candidate Name:** Deepak Ragavendra Panbhukarasu
+**Institution & Roll Identifier:** Vellore Institute of Technology-Chennai | 23BRS1434
+**GitHub Repository Link:** https://github.com/Deepak-Ragavendra/yubi-challenge
+**Target Commit Hash:** 6dcd0c8186a112f1d11df9ef56b5f21c02d91d7a
 
 ## 1. Problem Definition
 
@@ -29,7 +29,7 @@ measurable and the ledger exactly conserved, but misses toxic flow.
 
 ## 3. User Interface Design
 
-CLI first: `make run | test | demo | leaderboard | serve`, emitting a
+CLI: `make run | test | demo | leaderboard | serve`, emitting a
 markdown report, JSON artifacts and a live leaderboard on `:8787`. No GUI:
 the contract is one command, so the interface is the Makefile.
 
@@ -83,7 +83,7 @@ held-out), 60 s each.
 | MM-NoToxicity | 137.30 | 9.49 | 0.803 | 0 |
 | MM-Static | 106.80 | 8.13 | 0.281 | 0 |
 
-All invariants pass on all 80 episodes; zero kill switches. p99 decision
+All invariants pass across 80 episodes; zero kill switches. p99 decision
 latency **< 100 µs** vs a 25 ms timer; `make run` takes **32-36 s**
 (budget 180 s), 158 tests in ≈40 s; held-out seeds keep the ordering.
 
